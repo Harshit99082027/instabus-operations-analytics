@@ -1,0 +1,21 @@
+{
+  "simulated": true,
+  "bookings": 42000,
+  "operators": 8,
+  "gross_inr": 65581540,
+  "expected_payout_inr": 58635461,
+  "paid_inr": 58116775,
+  "matched": 40864,
+  "match_rate_pct": 97.3,
+  "exceptions": 1136,
+  "exception_rate_pct": 2.7,
+  "abs_variance_inr": 872893,
+  "net_variance_inr": -518685,
+  "missing": 486,
+  "duplicates": 114,
+  "duplicate_overpay_inr": 168143,
+  "worst_operator": "Operator H",
+  "worst_operator_exception_pct": 3.2,
+  "median_days_to_pay": 7.0,
+  "recovered_at_85pct_inr": 741959
+}

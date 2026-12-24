@@ -1,0 +1,5 @@
+exception,bookings,abs_variance,net_variance
+amount_mismatch,312,27217,-27104.25
+duplicate_payout,114,168143,168143.48
+missing_payout,486,668629,-668628.92
+wrong_commission,224,8904,8904.04

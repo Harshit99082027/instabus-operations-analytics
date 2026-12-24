@@ -1,0 +1,1001 @@
+booking_id,route,channel,seats,fare_per_seat,lead_days,gross_inr,cancelled,reason,hours_before_departure,policy_refund_pct,policy_refund_inr,actual_refund_inr,refund_variance_inr,refund_days,sla_breach,support_tickets
+SIM000020,Delhi-Lucknow,App,4,699,18,2796,True,Operator cancelled trip,60,100,2796.0,2796.0,0.0,9.4,True,3
+SIM000034,Delhi-Dehradun,App,1,449,7,449,True,Passenger plan change,12,50,224.5,224.5,0.0,3.1,False,1
+SIM000041,Delhi-Chandigarh,App,1,699,29,699,True,Passenger plan change,30,75,524.25,419.4,-104.85,3.2,False,0
+SIM000043,Delhi-Dehradun,Web,2,449,12,898,True,Passenger plan change,30,75,673.5,673.5,0.0,0.5,False,1
+SIM000048,Delhi-Jaipur,App,1,549,22,549,True,Passenger plan change,30,75,411.75,411.75,0.0,3.8,False,0
+SIM000059,Jaipur-Udaipur,App,1,699,15,699,True,Schedule change,2,0,0.0,0.0,0.0,5.3,True,2
+SIM000060,Delhi-Agra,App,4,549,7,2196,True,Passenger plan change,30,75,1647.0,1647.0,0.0,6.8,True,1
+SIM000066,Delhi-Chandigarh,App,1,649,4,649,True,Schedule change,60,90,584.1,584.1,0.0,1.5,False,0
+SIM000073,Jaipur-Udaipur,Web,3,449,18,1347,True,Passenger plan change,30,75,1010.25,1010.25,0.0,0.8,False,1
+SIM000087,Jaipur-Udaipur,Partner,4,899,15,3596,True,Passenger plan change,120,90,3236.4,3236.4,0.0,3.8,False,0
+SIM000088,Delhi-Lucknow,App,4,549,12,2196,True,Operator cancelled trip,60,100,2196.0,2196.0,0.0,4.0,False,0
+SIM000094,Delhi-Agra,Web,3,649,25,1947,True,Passenger plan change,6,25,486.75,486.75,0.0,2.9,False,0
+SIM000103,Delhi-Dehradun,App,2,449,3,898,True,Passenger plan change,30,75,673.5,673.5,0.0,0.5,False,0
+SIM000125,Delhi-Jaipur,App,1,899,3,899,True,Operator cancelled trip,60,100,899.0,899.0,0.0,8.1,True,3
+SIM000128,Delhi-Chandigarh,App,2,649,4,1298,True,Passenger plan change,30,75,973.5,973.5,0.0,2.9,False,0
+SIM000130,Delhi-Dehradun,Partner,1,449,23,449,True,Operator cancelled trip,60,100,449.0,449.0,0.0,7.1,True,3
+SIM000137,Delhi-Dehradun,Web,1,699,0,699,True,Passenger plan change,240,90,629.1,629.1,0.0,4.6,False,0
+SIM000160,Delhi-Agra,App,3,899,13,2697,True,Passenger plan change,60,90,2427.3,2427.3,0.0,5.0,False,1
+SIM000171,Delhi-Agra,Partner,3,449,4,1347,True,Passenger plan change,12,50,673.5,673.5,0.0,3.0,False,0
+SIM000190,Delhi-Chandigarh,Web,1,499,6,499,True,Passenger plan change,2,0,0.0,0.0,0.0,5.5,True,1
+SIM000197,Delhi-Jaipur,Partner,2,449,11,898,True,Passenger plan change,6,25,224.5,224.5,0.0,2.1,False,0
+SIM000224,Delhi-Dehradun,Web,4,449,1,1796,True,Schedule change,12,50,898.0,898.0,0.0,1.4,False,1
+SIM000245,Delhi-Lucknow,Web,3,549,0,1647,True,Passenger plan change,30,75,1235.25,1235.25,0.0,1.2,False,0
+SIM000249,Jaipur-Udaipur,App,1,699,14,699,True,Passenger plan change,60,90,629.1,629.1,0.0,4.7,False,0
+SIM000250,Jaipur-Udaipur,App,4,649,15,2596,True,Passenger plan change,2,0,0.0,0.0,0.0,1.8,False,0
+SIM000269,Jaipur-Udaipur,Web,3,899,3,2697,True,Schedule change,60,90,2427.3,2427.3,0.0,5.3,True,1
+SIM000270,Delhi-Lucknow,Partner,3,649,17,1947,True,Passenger plan change,30,75,1460.25,1460.25,0.0,1.5,False,0
+SIM000285,Delhi-Agra,App,1,549,3,549,True,Operator cancelled trip,30,100,549.0,549.0,0.0,5.5,True,1
+SIM000288,Delhi-Agra,App,1,649,22,649,True,Passenger plan change,240,90,584.1,584.1,0.0,3.5,False,0
+SIM000293,Delhi-Chandigarh,App,1,699,0,699,True,Passenger plan change,12,50,349.5,699.0,349.5,3.6,False,1
+SIM000304,Delhi-Dehradun,App,3,899,30,2697,True,Passenger plan change,2,0,0.0,0.0,0.0,0.5,False,0
+SIM000308,Delhi-Agra,App,1,449,12,449,True,Operator cancelled trip,30,100,449.0,449.0,0.0,7.9,True,2
+SIM000312,Delhi-Lucknow,App,3,549,22,1647,True,Operator cancelled trip,60,100,1647.0,1647.0,0.0,5.6,True,3
+SIM000319,Delhi-Lucknow,Partner,2,649,10,1298,True,Schedule change,12,50,649.0,649.0,0.0,4.9,False,0
+SIM000321,Delhi-Dehradun,Web,3,549,25,1647,True,Schedule change,12,50,823.5,823.5,0.0,3.3,False,0
+SIM000345,Delhi-Lucknow,Partner,1,649,1,649,True,Passenger plan change,120,90,584.1,584.1,0.0,4.1,False,0
+SIM000349,Delhi-Chandigarh,Web,3,899,17,2697,True,Schedule change,6,25,674.25,674.25,0.0,3.3,False,0
+SIM000361,Delhi-Chandigarh,Partner,1,899,13,899,True,Passenger plan change,12,50,449.5,449.5,0.0,5.4,True,1
+SIM000369,Delhi-Dehradun,Web,4,549,0,2196,True,Passenger plan change,120,90,1976.4,1976.4,0.0,3.6,False,0
+SIM000389,Delhi-Chandigarh,Web,2,549,0,1098,True,Payment failed after booking,12,100,1098.0,1098.0,0.0,0.5,False,0
+SIM000392,Delhi-Agra,App,4,899,14,3596,True,Passenger plan change,60,90,3236.4,3236.4,0.0,4.9,False,1
+SIM000398,Jaipur-Udaipur,App,2,649,21,1298,True,Passenger plan change,12,50,649.0,649.0,0.0,4.2,False,0
+SIM000399,Delhi-Dehradun,App,3,499,4,1497,True,Passenger plan change,60,90,1347.3,1347.3,0.0,0.5,False,1
+SIM000400,Delhi-Dehradun,Web,3,449,28,1347,True,Operator cancelled trip,120,100,1347.0,1077.6,-269.4,7.5,True,3
+SIM000404,Delhi-Jaipur,Web,2,649,6,1298,True,Schedule change,2,0,0.0,0.0,0.0,3.2,False,0
+SIM000412,Jaipur-Udaipur,App,3,699,0,2097,True,Passenger plan change,6,25,524.25,524.25,0.0,2.1,False,0
+SIM000417,Delhi-Dehradun,Partner,4,649,6,2596,True,Schedule change,60,90,2336.4,2336.4,0.0,6.6,True,3
+SIM000434,Delhi-Agra,App,2,549,5,1098,True,Schedule change,30,75,823.5,823.5,0.0,4.9,False,1
+SIM000444,Jaipur-Udaipur,Partner,2,699,14,1398,True,Passenger plan change,30,75,1048.5,1048.5,0.0,4.6,False,1
+SIM000462,Delhi-Chandigarh,Web,3,699,12,2097,True,Operator cancelled trip,30,100,2097.0,2097.0,0.0,6.4,True,2
+SIM000476,Delhi-Dehradun,Web,2,499,2,998,True,Passenger plan change,12,50,499.0,499.0,0.0,5.1,True,1
+SIM000484,Delhi-Chandigarh,Web,2,699,4,1398,True,Passenger plan change,240,90,1258.2,1258.2,0.0,4.7,False,0
+SIM000485,Jaipur-Udaipur,Web,2,899,27,1798,True,Passenger plan change,240,90,1618.2,1618.2,0.0,4.4,False,0
+SIM000499,Delhi-Jaipur,Web,3,449,15,1347,True,Passenger plan change,60,90,1212.3,1212.3,0.0,8.4,True,3
+SIM000500,Delhi-Dehradun,App,1,449,15,449,True,Passenger plan change,30,75,336.75,336.75,0.0,10.8,True,1
+SIM000503,Delhi-Agra,App,1,649,25,649,True,Passenger plan change,12,50,324.5,324.5,0.0,5.2,True,2
+SIM000505,Delhi-Jaipur,Web,3,449,24,1347,True,Payment failed after booking,30,100,1347.0,1347.0,0.0,7.5,True,1
+SIM000507,Delhi-Agra,Partner,3,499,4,1497,True,Operator cancelled trip,6,100,1497.0,1497.0,0.0,7.5,True,1
+SIM000512,Delhi-Dehradun,App,2,899,3,1798,True,Schedule change,12,50,899.0,899.0,0.0,3.0,False,0
+SIM000513,Delhi-Chandigarh,Partner,1,899,11,899,True,Passenger plan change,12,50,449.5,449.5,0.0,4.5,False,0
+SIM000525,Delhi-Agra,App,1,899,22,899,True,Schedule change,60,90,809.1,809.1,0.0,2.3,False,1
+SIM000542,Delhi-Jaipur,App,3,649,24,1947,True,Passenger plan change,12,50,973.5,973.5,0.0,6.0,True,3
+SIM000553,Delhi-Jaipur,App,3,449,15,1347,True,Operator cancelled trip,2,100,1347.0,1347.0,0.0,1.7,False,0
+SIM000555,Delhi-Dehradun,App,3,499,3,1497,True,Passenger plan change,2,0,0.0,0.0,0.0,2.7,False,1
+SIM000565,Delhi-Agra,Partner,4,449,4,1796,True,Passenger plan change,120,90,1616.4,1616.4,0.0,3.4,False,0
+SIM000576,Jaipur-Udaipur,App,1,649,1,649,True,Passenger plan change,30,75,486.75,486.75,0.0,6.7,True,2
+SIM000600,Delhi-Chandigarh,Partner,4,449,0,1796,True,Passenger plan change,30,75,1347.0,1347.0,0.0,6.9,True,1
+SIM000612,Delhi-Jaipur,App,2,699,0,1398,True,Payment failed after booking,2,100,1398.0,1398.0,0.0,2.5,False,0
+SIM000626,Delhi-Lucknow,Web,2,449,2,898,True,Passenger plan change,6,25,224.5,224.5,0.0,1.5,False,0
+SIM000628,Delhi-Dehradun,App,2,649,29,1298,True,Passenger plan change,240,90,1168.2,1168.2,0.0,3.0,False,0
+SIM000629,Delhi-Dehradun,Partner,4,549,29,2196,True,Passenger plan change,12,50,1098.0,1098.0,0.0,5.1,True,1
+SIM000633,Delhi-Lucknow,Web,3,649,1,1947,True,Passenger plan change,12,50,973.5,973.5,0.0,0.5,False,1
+SIM000647,Delhi-Jaipur,App,4,549,22,2196,True,Passenger plan change,12,50,1098.0,1098.0,0.0,7.0,True,3
+SIM000648,Delhi-Agra,App,3,899,28,2697,True,Schedule change,120,90,2427.3,2427.3,0.0,5.7,True,3
+SIM000666,Delhi-Chandigarh,App,1,499,6,499,True,Passenger plan change,30,75,374.25,374.25,0.0,6.5,True,3
+SIM000702,Delhi-Agra,App,3,449,23,1347,True,Schedule change,2,0,0.0,0.0,0.0,4.9,False,0
+SIM000724,Delhi-Lucknow,App,3,699,6,2097,True,Passenger plan change,240,90,1887.3,1887.3,0.0,0.9,False,0
+SIM000728,Delhi-Jaipur,App,1,699,9,699,True,Payment failed after booking,12,100,699.0,699.0,0.0,5.0,False,0
+SIM000744,Delhi-Lucknow,Partner,4,699,8,2796,True,Passenger plan change,30,75,2097.0,2097.0,0.0,3.1,False,0
+SIM000752,Delhi-Lucknow,Partner,1,649,27,649,True,Schedule change,60,90,584.1,584.1,0.0,1.8,False,0
+SIM000763,Delhi-Chandigarh,Web,1,649,28,649,True,Passenger plan change,12,50,324.5,324.5,0.0,0.5,False,0
+SIM000772,Delhi-Lucknow,App,3,699,4,2097,True,Operator cancelled trip,6,100,2097.0,2097.0,0.0,3.7,False,0
+SIM000773,Delhi-Lucknow,Web,2,649,0,1298,True,Passenger plan change,30,75,973.5,973.5,0.0,5.9,True,1
+SIM000797,Delhi-Dehradun,Web,4,449,3,1796,True,Operator cancelled trip,60,100,1796.0,1436.8,-359.2,7.3,True,1
+SIM000807,Jaipur-Udaipur,Web,1,499,27,499,True,Passenger plan change,30,75,374.25,499.0,124.75,3.7,False,0
+SIM000809,Delhi-Dehradun,App,4,449,1,1796,True,Payment failed after booking,2,100,1796.0,1796.0,0.0,5.9,True,2
+SIM000836,Delhi-Lucknow,App,3,549,23,1647,True,Passenger plan change,60,90,1482.3,1482.3,0.0,4.9,False,1
+SIM000845,Delhi-Chandigarh,App,3,899,6,2697,True,Schedule change,120,90,2427.3,2427.3,0.0,5.5,True,3
+SIM000847,Delhi-Dehradun,Partner,4,449,26,1796,True,Schedule change,2,0,0.0,0.0,0.0,2.3,False,0
+SIM000861,Delhi-Chandigarh,App,3,649,8,1947,True,Payment failed after booking,30,100,1947.0,1947.0,0.0,3.0,False,0
+SIM000871,Delhi-Dehradun,App,3,499,27,1497,True,Passenger plan change,30,75,1122.75,1122.75,0.0,0.7,False,0
+SIM000875,Jaipur-Udaipur,Web,1,899,7,899,True,Passenger plan change,2,0,0.0,0.0,0.0,4.6,False,0
+SIM000895,Delhi-Chandigarh,App,2,549,1,1098,True,Passenger plan change,2,0,0.0,0.0,0.0,4.7,False,0
+SIM000927,Delhi-Chandigarh,App,1,549,15,549,True,Passenger plan change,30,75,411.75,411.75,0.0,4.6,False,0
+SIM000932,Delhi-Chandigarh,App,1,449,2,449,True,Passenger plan change,6,25,112.25,112.25,0.0,1.5,False,0
+SIM000935,Delhi-Chandigarh,Web,3,549,21,1647,True,Payment failed after booking,6,100,1647.0,1647.0,0.0,1.6,False,1
+SIM000945,Delhi-Jaipur,App,3,499,0,1497,True,Passenger plan change,60,90,1347.3,1347.3,0.0,5.2,True,3
+SIM000946,Delhi-Agra,App,2,499,11,998,True,Passenger plan change,30,75,748.5,748.5,0.0,1.8,False,1
+SIM000948,Delhi-Dehradun,App,1,449,29,449,True,Passenger plan change,6,25,112.25,112.25,0.0,3.9,False,0
+SIM000968,Delhi-Chandigarh,Web,2,699,17,1398,True,Passenger plan change,30,75,1048.5,1048.5,0.0,4.7,False,1
+SIM000987,Delhi-Agra,App,1,899,11,899,True,Passenger plan change,60,90,809.1,809.1,0.0,2.7,False,0
+SIM000989,Jaipur-Udaipur,App,3,549,12,1647,True,Passenger plan change,60,90,1482.3,1482.3,0.0,0.5,False,0
+SIM000995,Delhi-Chandigarh,Partner,4,549,29,2196,True,Passenger plan change,30,75,1647.0,1647.0,0.0,3.6,False,0
+SIM000998,Jaipur-Udaipur,App,2,899,17,1798,True,Schedule change,30,75,1348.5,1348.5,0.0,4.7,False,0
+SIM000999,Delhi-Jaipur,App,4,449,22,1796,True,Payment failed after booking,30,100,1796.0,1796.0,0.0,5.9,True,1
+SIM001000,Jaipur-Udaipur,App,1,499,10,499,True,Operator cancelled trip,2,100,499.0,499.0,0.0,6.2,True,1
+SIM001001,Jaipur-Udaipur,App,4,649,22,2596,True,Passenger plan change,60,90,2336.4,2336.4,0.0,6.0,True,3
+SIM001010,Jaipur-Udaipur,App,2,899,24,1798,True,Operator cancelled trip,6,100,1798.0,1798.0,0.0,1.5,False,1
+SIM001025,Delhi-Jaipur,Web,2,449,12,898,True,Schedule change,12,50,449.0,449.0,0.0,4.5,False,0
+SIM001029,Delhi-Lucknow,Web,2,549,11,1098,True,Passenger plan change,60,90,988.2,988.2,0.0,7.0,True,3
+SIM001047,Jaipur-Udaipur,App,4,699,5,2796,True,Passenger plan change,60,90,2516.4,2516.4,0.0,7.0,True,1
+SIM001049,Delhi-Lucknow,Web,1,699,27,699,True,Passenger plan change,30,75,524.25,524.25,0.0,5.4,True,3
+SIM001050,Delhi-Chandigarh,App,1,549,6,549,True,Payment failed after booking,120,100,549.0,549.0,0.0,4.3,False,0
+SIM001056,Delhi-Lucknow,Partner,1,499,8,499,True,Schedule change,6,25,124.75,124.75,0.0,6.3,True,3
+SIM001062,Delhi-Dehradun,App,1,899,23,899,True,Payment failed after booking,2,100,899.0,899.0,0.0,9.9,True,3
+SIM001064,Delhi-Dehradun,Web,3,649,7,1947,True,Passenger plan change,60,90,1752.3,1752.3,0.0,5.8,True,3
+SIM001069,Jaipur-Udaipur,Web,1,549,17,549,True,Schedule change,60,90,494.1,494.1,0.0,4.0,False,0
+SIM001072,Delhi-Chandigarh,App,1,449,5,449,True,Passenger plan change,30,75,336.75,449.0,112.25,3.0,False,0
+SIM001081,Delhi-Agra,Partner,1,499,29,499,True,Passenger plan change,2,0,0.0,0.0,0.0,2.5,False,1
+SIM001089,Delhi-Lucknow,Web,4,899,7,3596,True,Passenger plan change,120,90,3236.4,3236.4,0.0,4.7,False,0
+SIM001098,Delhi-Jaipur,App,4,649,16,2596,True,Passenger plan change,30,75,1947.0,1947.0,0.0,6.1,True,2
+SIM001099,Jaipur-Udaipur,App,1,899,18,899,True,Passenger plan change,60,90,809.1,809.1,0.0,4.8,False,0
+SIM001105,Delhi-Lucknow,App,3,699,23,2097,True,Passenger plan change,12,50,1048.5,1048.5,0.0,7.3,True,3
+SIM001108,Delhi-Lucknow,App,3,549,18,1647,True,Passenger plan change,6,25,411.75,411.75,0.0,4.5,False,0
+SIM001123,Delhi-Lucknow,App,3,649,25,1947,True,Payment failed after booking,12,100,1947.0,1947.0,0.0,2.7,False,0
+SIM001126,Jaipur-Udaipur,App,3,899,17,2697,True,Passenger plan change,12,50,1348.5,1348.5,0.0,3.0,False,0
+SIM001144,Delhi-Jaipur,Web,3,899,5,2697,True,Operator cancelled trip,12,100,2697.0,2697.0,0.0,6.3,True,3
+SIM001148,Delhi-Dehradun,App,1,499,4,499,True,Passenger plan change,12,50,249.5,249.5,0.0,0.6,False,1
+SIM001155,Jaipur-Udaipur,App,3,449,5,1347,True,Passenger plan change,12,50,673.5,673.5,0.0,4.2,False,0
+SIM001179,Jaipur-Udaipur,Web,4,449,0,1796,True,Passenger plan change,60,90,1616.4,1616.4,0.0,5.9,True,1
+SIM001180,Delhi-Chandigarh,App,2,649,25,1298,True,Passenger plan change,2,0,0.0,0.0,0.0,4.6,False,0
+SIM001186,Delhi-Jaipur,App,1,449,18,449,True,Schedule change,240,90,404.1,404.1,0.0,5.8,True,2
+SIM001199,Delhi-Dehradun,App,2,499,20,998,True,Passenger plan change,60,90,898.2,898.2,0.0,5.2,True,3
+SIM001209,Delhi-Agra,Web,1,699,10,699,True,Schedule change,240,90,629.1,629.1,0.0,3.4,False,0
+SIM001213,Delhi-Agra,App,3,699,5,2097,True,Passenger plan change,30,75,1572.75,1572.75,0.0,0.5,False,1
+SIM001214,Delhi-Lucknow,Partner,4,699,7,2796,True,Schedule change,2,0,0.0,0.0,0.0,3.2,False,0
+SIM001215,Delhi-Chandigarh,Web,1,899,8,899,True,Operator cancelled trip,2,100,899.0,899.0,0.0,5.7,True,3
+SIM001217,Jaipur-Udaipur,App,1,499,8,499,True,Payment failed after booking,6,100,499.0,499.0,0.0,3.6,False,0
+SIM001226,Jaipur-Udaipur,App,1,449,8,449,True,Passenger plan change,30,75,336.75,336.75,0.0,4.8,False,0
+SIM001237,Delhi-Jaipur,App,4,649,30,2596,True,Passenger plan change,6,25,649.0,649.0,0.0,5.7,True,2
+SIM001242,Delhi-Lucknow,Web,1,649,2,649,True,Schedule change,6,25,162.25,162.25,0.0,5.8,True,2
+SIM001244,Delhi-Jaipur,Partner,4,499,5,1996,True,Operator cancelled trip,30,100,1996.0,1996.0,0.0,6.0,True,1
+SIM001245,Delhi-Jaipur,Web,3,449,0,1347,True,Operator cancelled trip,30,100,1347.0,1347.0,0.0,8.3,True,1
+SIM001251,Delhi-Agra,Partner,4,549,0,2196,True,Passenger plan change,60,90,1976.4,1976.4,0.0,3.3,False,1
+SIM001256,Jaipur-Udaipur,App,3,449,30,1347,True,Passenger plan change,120,90,1212.3,1212.3,0.0,5.2,True,1
+SIM001268,Delhi-Lucknow,App,3,699,7,2097,True,Passenger plan change,240,90,1887.3,1887.3,0.0,2.7,False,0
+SIM001300,Delhi-Lucknow,App,3,549,23,1647,True,Operator cancelled trip,2,100,1647.0,1647.0,0.0,11.2,True,3
+SIM001304,Jaipur-Udaipur,App,4,899,22,3596,True,Passenger plan change,12,50,1798.0,1798.0,0.0,4.9,False,1
+SIM001306,Delhi-Lucknow,App,2,549,9,1098,True,Operator cancelled trip,6,100,1098.0,1098.0,0.0,3.3,False,0
+SIM001309,Delhi-Lucknow,App,2,549,26,1098,True,Passenger plan change,12,50,549.0,549.0,0.0,2.3,False,0
+SIM001311,Delhi-Dehradun,App,2,699,30,1398,True,Schedule change,30,75,1048.5,1048.5,0.0,6.3,True,3
+SIM001317,Jaipur-Udaipur,Web,2,549,24,1098,True,Schedule change,240,90,988.2,988.2,0.0,3.2,False,0
+SIM001333,Delhi-Dehradun,App,1,549,2,549,True,Passenger plan change,30,75,411.75,411.75,0.0,4.5,False,0
+SIM001345,Jaipur-Udaipur,App,4,649,23,2596,True,Operator cancelled trip,12,100,2596.0,2596.0,0.0,7.5,True,3
+SIM001352,Delhi-Dehradun,Web,3,499,14,1497,True,Passenger plan change,120,90,1347.3,1347.3,0.0,7.9,True,1
+SIM001353,Jaipur-Udaipur,Web,2,649,15,1298,True,Operator cancelled trip,6,100,1298.0,1298.0,0.0,7.4,True,3
+SIM001365,Delhi-Chandigarh,Web,3,649,17,1947,True,Schedule change,30,75,1460.25,1460.25,0.0,0.7,False,0
+SIM001370,Delhi-Jaipur,App,2,449,26,898,True,Passenger plan change,6,25,224.5,224.5,0.0,6.1,True,2
+SIM001371,Jaipur-Udaipur,App,3,699,16,2097,True,Operator cancelled trip,30,100,2097.0,2097.0,0.0,3.7,False,0
+SIM001385,Jaipur-Udaipur,App,1,649,6,649,True,Schedule change,2,0,0.0,0.0,0.0,5.8,True,3
+SIM001409,Jaipur-Udaipur,Web,4,899,0,3596,True,Passenger plan change,120,90,3236.4,3236.4,0.0,0.5,False,1
+SIM001417,Delhi-Dehradun,Web,3,449,6,1347,True,Passenger plan change,12,50,673.5,673.5,0.0,3.4,False,0
+SIM001419,Delhi-Agra,App,1,499,15,499,True,Operator cancelled trip,240,100,499.0,499.0,0.0,12.1,True,2
+SIM001422,Delhi-Chandigarh,Partner,1,499,13,499,True,Schedule change,120,90,449.1,449.1,0.0,0.5,False,1
+SIM001425,Delhi-Lucknow,Web,3,549,14,1647,True,Payment failed after booking,30,100,1647.0,1647.0,0.0,4.9,False,0
+SIM001428,Delhi-Lucknow,Web,1,699,1,699,True,Passenger plan change,2,0,0.0,0.0,0.0,1.2,False,0
+SIM001430,Delhi-Agra,App,4,449,24,1796,True,Passenger plan change,2,0,0.0,0.0,0.0,4.0,False,0
+SIM001431,Delhi-Agra,App,4,699,3,2796,True,Schedule change,60,90,2516.4,2516.4,0.0,2.8,False,0
+SIM001443,Delhi-Lucknow,App,3,549,20,1647,True,Operator cancelled trip,240,100,1647.0,1647.0,0.0,1.6,False,1
+SIM001446,Delhi-Jaipur,App,3,449,19,1347,True,Passenger plan change,6,25,336.75,336.75,0.0,1.2,False,0
+SIM001449,Delhi-Jaipur,App,4,699,10,2796,True,Passenger plan change,12,50,1398.0,1398.0,0.0,4.3,False,1
+SIM001454,Jaipur-Udaipur,App,4,449,1,1796,True,Operator cancelled trip,6,100,1796.0,1796.0,0.0,8.1,True,3
+SIM001467,Delhi-Chandigarh,Partner,2,449,0,898,True,Passenger plan change,2,0,0.0,0.0,0.0,9.5,True,1
+SIM001468,Jaipur-Udaipur,Partner,3,449,28,1347,True,Operator cancelled trip,30,100,1347.0,1347.0,0.0,6.6,True,3
+SIM001497,Delhi-Chandigarh,Web,3,549,12,1647,True,Payment failed after booking,60,100,1647.0,1647.0,0.0,0.8,False,0
+SIM001500,Jaipur-Udaipur,App,2,499,20,998,True,Operator cancelled trip,6,100,998.0,998.0,0.0,8.6,True,1
+SIM001522,Delhi-Dehradun,Web,3,449,23,1347,True,Schedule change,30,75,1010.25,1010.25,0.0,4.6,False,0
+SIM001547,Jaipur-Udaipur,Partner,1,899,29,899,True,Operator cancelled trip,30,100,899.0,899.0,0.0,7.1,True,2
+SIM001549,Delhi-Jaipur,Web,1,699,0,699,True,Passenger plan change,30,75,524.25,524.25,0.0,4.8,False,0
+SIM001550,Delhi-Dehradun,Partner,4,649,30,2596,True,Operator cancelled trip,60,100,2596.0,2596.0,0.0,4.0,False,0
+SIM001566,Delhi-Dehradun,App,1,499,15,499,True,Passenger plan change,12,50,249.5,249.5,0.0,5.7,True,3
+SIM001582,Jaipur-Udaipur,Web,1,449,29,449,True,Passenger plan change,60,90,404.1,404.1,0.0,5.4,True,3
+SIM001593,Jaipur-Udaipur,Partner,2,899,8,1798,True,Schedule change,120,90,1618.2,1798.0,179.8,4.9,False,0
+SIM001604,Delhi-Lucknow,Partner,4,649,10,2596,True,Operator cancelled trip,12,100,2596.0,2596.0,0.0,6.1,True,2
+SIM001608,Delhi-Dehradun,Web,3,899,18,2697,True,Operator cancelled trip,12,100,2697.0,2697.0,0.0,6.6,True,1
+SIM001615,Delhi-Chandigarh,App,1,449,22,449,True,Passenger plan change,12,50,224.5,449.0,224.5,4.9,False,0
+SIM001621,Delhi-Lucknow,Web,3,549,2,1647,True,Passenger plan change,12,50,823.5,823.5,0.0,0.5,False,0
+SIM001630,Delhi-Dehradun,Web,3,549,0,1647,True,Payment failed after booking,240,100,1647.0,1647.0,0.0,5.5,True,2
+SIM001632,Delhi-Jaipur,App,1,899,7,899,True,Operator cancelled trip,60,100,899.0,899.0,0.0,6.0,True,3
+SIM001636,Delhi-Lucknow,App,1,699,26,699,True,Operator cancelled trip,6,100,699.0,699.0,0.0,3.5,False,0
+SIM001641,Delhi-Jaipur,App,3,649,11,1947,True,Schedule change,2,0,0.0,0.0,0.0,9.5,True,1
+SIM001664,Jaipur-Udaipur,App,1,649,19,649,True,Passenger plan change,30,75,486.75,486.75,0.0,3.7,False,0
+SIM001668,Delhi-Dehradun,App,4,899,1,3596,True,Passenger plan change,12,50,1798.0,1798.0,0.0,6.2,True,3
+SIM001669,Delhi-Dehradun,Web,4,499,6,1996,True,Operator cancelled trip,6,100,1996.0,1996.0,0.0,5.0,False,0
+SIM001672,Delhi-Chandigarh,App,2,449,2,898,True,Passenger plan change,12,50,449.0,449.0,0.0,0.9,False,0
+SIM001690,Delhi-Jaipur,App,1,699,9,699,True,Schedule change,120,90,629.1,629.1,0.0,1.0,False,0
+SIM001692,Delhi-Chandigarh,App,2,649,21,1298,True,Passenger plan change,30,75,973.5,973.5,0.0,2.5,False,0
+SIM001695,Delhi-Lucknow,Web,3,549,16,1647,True,Operator cancelled trip,12,100,1647.0,1647.0,0.0,7.5,True,2
+SIM001699,Delhi-Jaipur,Web,2,449,25,898,True,Passenger plan change,30,75,673.5,898.0,224.5,3.2,False,0
+SIM001701,Delhi-Chandigarh,App,4,499,6,1996,True,Passenger plan change,30,75,1497.0,1497.0,0.0,6.0,True,1
+SIM001704,Delhi-Chandigarh,App,1,899,2,899,True,Passenger plan change,60,90,809.1,809.1,0.0,3.3,False,0
+SIM001708,Delhi-Dehradun,App,1,899,5,899,True,Passenger plan change,12,50,449.5,449.5,0.0,5.4,True,1
+SIM001713,Delhi-Dehradun,App,2,699,4,1398,True,Schedule change,60,90,1258.2,1258.2,0.0,3.3,False,0
+SIM001730,Delhi-Jaipur,Partner,1,899,2,899,True,Passenger plan change,60,90,809.1,809.1,0.0,9.0,True,3
+SIM001732,Delhi-Dehradun,Web,4,499,9,1996,True,Passenger plan change,60,90,1796.4,1796.4,0.0,6.1,True,3
+SIM001733,Jaipur-Udaipur,Web,2,699,16,1398,True,Schedule change,120,90,1258.2,1258.2,0.0,3.5,False,0
+SIM001741,Delhi-Dehradun,Web,4,649,30,2596,True,Passenger plan change,6,25,649.0,649.0,0.0,7.6,True,2
+SIM001750,Delhi-Jaipur,App,2,449,17,898,True,Passenger plan change,30,75,673.5,673.5,0.0,6.7,True,1
+SIM001768,Jaipur-Udaipur,App,4,549,18,2196,True,Passenger plan change,12,50,1098.0,1098.0,0.0,6.4,True,1
+SIM001784,Delhi-Jaipur,Web,2,649,29,1298,True,Operator cancelled trip,2,100,1298.0,1298.0,0.0,6.5,True,3
+SIM001798,Delhi-Agra,Web,2,649,15,1298,True,Operator cancelled trip,2,100,1298.0,1298.0,0.0,6.5,True,1
+SIM001799,Delhi-Chandigarh,App,1,899,11,899,True,Operator cancelled trip,6,100,899.0,899.0,0.0,8.4,True,1
+SIM001807,Delhi-Agra,Web,4,499,21,1996,True,Passenger plan change,12,50,998.0,998.0,0.0,2.3,False,0
+SIM001816,Jaipur-Udaipur,App,4,499,5,1996,True,Passenger plan change,30,75,1497.0,1497.0,0.0,0.5,False,1
+SIM001825,Jaipur-Udaipur,App,1,499,12,499,True,Passenger plan change,60,90,449.1,449.1,0.0,3.4,False,0
+SIM001837,Delhi-Lucknow,App,3,449,22,1347,True,Passenger plan change,12,50,673.5,673.5,0.0,5.7,True,3
+SIM001853,Delhi-Dehradun,Web,3,699,13,2097,True,Passenger plan change,12,50,1048.5,1048.5,0.0,2.6,False,1
+SIM001877,Delhi-Chandigarh,App,4,699,16,2796,True,Passenger plan change,6,25,699.0,699.0,0.0,4.3,False,1
+SIM001906,Delhi-Agra,App,3,549,11,1647,True,Schedule change,30,75,1235.25,1235.25,0.0,3.9,False,0
+SIM001943,Jaipur-Udaipur,App,3,499,1,1497,True,Operator cancelled trip,2,100,1497.0,1497.0,0.0,3.7,False,1
+SIM001952,Delhi-Jaipur,App,2,899,10,1798,True,Operator cancelled trip,2,100,1798.0,1798.0,0.0,7.8,True,3
+SIM001958,Delhi-Lucknow,App,1,549,14,549,True,Schedule change,30,75,411.75,411.75,0.0,0.9,False,1
+SIM001969,Delhi-Jaipur,Partner,4,449,17,1796,True,Passenger plan change,30,75,1347.0,1347.0,0.0,8.1,True,2
+SIM001980,Jaipur-Udaipur,App,2,499,11,998,True,Passenger plan change,12,50,499.0,499.0,0.0,2.0,False,0
+SIM002005,Jaipur-Udaipur,Partner,3,699,21,2097,True,Passenger plan change,6,25,524.25,524.25,0.0,2.7,False,0
+SIM002007,Delhi-Agra,App,1,449,8,449,True,Passenger plan change,30,75,336.75,336.75,0.0,3.9,False,1
+SIM002010,Jaipur-Udaipur,App,3,499,6,1497,True,Passenger plan change,12,50,748.5,748.5,0.0,7.9,True,2
+SIM002011,Delhi-Jaipur,App,4,549,22,2196,True,Passenger plan change,240,90,1976.4,1976.4,0.0,8.8,True,3
+SIM002013,Delhi-Jaipur,App,3,699,8,2097,True,Schedule change,30,75,1572.75,1572.75,0.0,6.6,True,2
+SIM002019,Delhi-Jaipur,Web,3,499,21,1497,True,Operator cancelled trip,12,100,1497.0,1497.0,0.0,7.0,True,2
+SIM002031,Delhi-Dehradun,Partner,1,699,13,699,True,Operator cancelled trip,60,100,699.0,699.0,0.0,4.6,False,0
+SIM002033,Jaipur-Udaipur,App,4,499,19,1996,True,Passenger plan change,6,25,499.0,499.0,0.0,7.6,True,1
+SIM002056,Delhi-Agra,Web,3,549,24,1647,True,Operator cancelled trip,120,100,1647.0,1647.0,0.0,9.0,True,3
+SIM002059,Delhi-Chandigarh,App,1,649,3,649,True,Passenger plan change,60,90,584.1,584.1,0.0,4.4,False,0
+SIM002065,Delhi-Dehradun,App,2,449,7,898,True,Schedule change,60,90,808.2,808.2,0.0,2.0,False,0
+SIM002074,Delhi-Chandigarh,App,3,699,13,2097,True,Operator cancelled trip,12,100,2097.0,2097.0,0.0,10.3,True,2
+SIM002076,Jaipur-Udaipur,App,3,899,6,2697,True,Passenger plan change,6,25,674.25,674.25,0.0,7.4,True,1
+SIM002092,Delhi-Dehradun,Web,3,449,6,1347,True,Passenger plan change,6,25,336.75,336.75,0.0,4.6,False,1
+SIM002094,Delhi-Chandigarh,App,3,449,15,1347,True,Schedule change,60,90,1212.3,1212.3,0.0,7.6,True,3
+SIM002099,Jaipur-Udaipur,Web,2,549,3,1098,True,Passenger plan change,30,75,823.5,823.5,0.0,4.5,False,0
+SIM002106,Delhi-Dehradun,Web,4,649,28,2596,True,Passenger plan change,120,90,2336.4,2336.4,0.0,2.9,False,1
+SIM002109,Delhi-Lucknow,Partner,2,899,10,1798,True,Operator cancelled trip,120,100,1798.0,1798.0,0.0,5.6,True,2
+SIM002123,Jaipur-Udaipur,App,2,499,28,998,True,Passenger plan change,240,90,898.2,898.2,0.0,2.6,False,1
+SIM002129,Delhi-Agra,App,3,649,16,1947,True,Schedule change,12,50,973.5,778.8,-194.7,2.2,False,0
+SIM002133,Delhi-Agra,App,2,649,14,1298,True,Passenger plan change,12,50,649.0,649.0,0.0,1.9,False,0
+SIM002141,Delhi-Jaipur,Partner,3,549,26,1647,True,Operator cancelled trip,30,100,1647.0,1647.0,0.0,8.0,True,1
+SIM002144,Delhi-Agra,App,4,649,9,2596,True,Passenger plan change,12,50,1298.0,1298.0,0.0,5.1,True,1
+SIM002157,Delhi-Agra,App,3,549,8,1647,True,Passenger plan change,6,25,411.75,411.75,0.0,0.5,False,1
+SIM002163,Delhi-Lucknow,Partner,2,499,18,998,True,Schedule change,6,25,249.5,249.5,0.0,4.3,False,0
+SIM002167,Delhi-Chandigarh,App,3,899,3,2697,True,Passenger plan change,12,50,1348.5,1348.5,0.0,4.2,False,1
+SIM002191,Delhi-Lucknow,Web,3,649,22,1947,True,Operator cancelled trip,30,100,1947.0,1947.0,0.0,5.7,True,3
+SIM002192,Delhi-Chandigarh,Web,4,699,17,2796,True,Passenger plan change,60,90,2516.4,2516.4,0.0,0.5,False,1
+SIM002198,Delhi-Dehradun,Partner,1,899,13,899,True,Schedule change,60,90,809.1,809.1,0.0,4.8,False,0
+SIM002205,Delhi-Jaipur,App,4,499,26,1996,True,Passenger plan change,30,75,1497.0,1497.0,0.0,5.3,True,2
+SIM002215,Jaipur-Udaipur,Web,2,549,19,1098,True,Passenger plan change,30,75,823.5,823.5,0.0,0.5,False,0
+SIM002216,Delhi-Jaipur,App,3,699,2,2097,True,Operator cancelled trip,30,100,2097.0,2097.0,0.0,8.9,True,3
+SIM002236,Delhi-Jaipur,App,3,899,7,2697,True,Passenger plan change,12,50,1348.5,1348.5,0.0,2.6,False,0
+SIM002248,Delhi-Dehradun,Web,1,899,3,899,True,Passenger plan change,30,75,674.25,674.25,0.0,7.4,True,3
+SIM002258,Delhi-Lucknow,Web,4,649,27,2596,True,Passenger plan change,30,75,1947.0,1947.0,0.0,6.0,True,3
+SIM002274,Delhi-Lucknow,App,2,499,3,998,True,Passenger plan change,30,75,748.5,748.5,0.0,5.1,True,3
+SIM002278,Delhi-Jaipur,App,1,449,19,449,True,Schedule change,6,25,112.25,112.25,0.0,5.8,True,1
+SIM002282,Delhi-Dehradun,App,2,449,1,898,True,Passenger plan change,12,50,449.0,449.0,0.0,1.5,False,0
+SIM002289,Delhi-Jaipur,App,1,449,28,449,True,Payment failed after booking,30,100,449.0,449.0,0.0,6.5,True,1
+SIM002294,Delhi-Dehradun,App,3,549,12,1647,True,Operator cancelled trip,60,100,1647.0,1647.0,0.0,5.2,True,2
+SIM002300,Delhi-Lucknow,Web,4,899,2,3596,True,Operator cancelled trip,6,100,3596.0,3596.0,0.0,4.1,False,0
+SIM002308,Delhi-Chandigarh,App,4,499,9,1996,True,Schedule change,60,90,1796.4,1796.4,0.0,8.1,True,1
+SIM002309,Delhi-Lucknow,App,1,649,21,649,True,Passenger plan change,6,25,162.25,162.25,0.0,3.0,False,1
+SIM002311,Delhi-Jaipur,App,1,699,12,699,True,Passenger plan change,240,90,629.1,629.1,0.0,5.5,True,3
+SIM002334,Delhi-Agra,App,3,899,4,2697,True,Operator cancelled trip,30,100,2697.0,2697.0,0.0,7.8,True,2
+SIM002345,Delhi-Agra,Web,4,549,6,2196,True,Schedule change,12,50,1098.0,1098.0,0.0,7.5,True,1
+SIM002347,Delhi-Dehradun,Web,2,549,24,1098,True,Passenger plan change,6,25,274.5,274.5,0.0,3.6,False,0
+SIM002353,Delhi-Lucknow,App,4,499,23,1996,True,Passenger plan change,12,50,998.0,998.0,0.0,7.0,True,1
+SIM002374,Delhi-Lucknow,App,4,899,0,3596,True,Passenger plan change,60,90,3236.4,3236.4,0.0,1.3,False,1
+SIM002391,Delhi-Dehradun,Web,3,649,2,1947,True,Passenger plan change,120,90,1752.3,1752.3,0.0,4.6,False,0
+SIM002409,Delhi-Lucknow,Web,3,649,9,1947,True,Operator cancelled trip,6,100,1947.0,1947.0,0.0,5.3,True,1
+SIM002416,Delhi-Jaipur,App,4,549,16,2196,True,Operator cancelled trip,6,100,2196.0,2196.0,0.0,8.5,True,1
+SIM002436,Jaipur-Udaipur,App,1,699,4,699,True,Passenger plan change,240,90,629.1,629.1,0.0,3.0,False,0
+SIM002440,Jaipur-Udaipur,App,2,649,22,1298,True,Passenger plan change,2,0,0.0,0.0,0.0,4.1,False,0
+SIM002447,Delhi-Agra,Partner,4,899,22,3596,True,Passenger plan change,30,75,2697.0,2697.0,0.0,0.5,False,1
+SIM002449,Delhi-Chandigarh,App,4,499,16,1996,True,Passenger plan change,120,90,1796.4,1796.4,0.0,2.7,False,0
+SIM002474,Delhi-Lucknow,Web,3,449,27,1347,True,Passenger plan change,120,90,1212.3,1212.3,0.0,5.8,True,1
+SIM002477,Jaipur-Udaipur,Web,4,549,1,2196,True,Schedule change,6,25,549.0,549.0,0.0,2.1,False,0
+SIM002489,Delhi-Lucknow,App,4,699,25,2796,True,Passenger plan change,12,50,1398.0,1398.0,0.0,5.8,True,1
+SIM002498,Delhi-Lucknow,App,2,499,14,998,True,Passenger plan change,6,25,249.5,249.5,0.0,3.3,False,0
+SIM002513,Delhi-Agra,App,2,699,23,1398,True,Passenger plan change,240,90,1258.2,1258.2,0.0,1.7,False,1
+SIM002522,Delhi-Lucknow,App,1,699,11,699,True,Operator cancelled trip,30,100,699.0,699.0,0.0,4.5,False,0
+SIM002525,Jaipur-Udaipur,App,1,899,22,899,True,Passenger plan change,60,90,809.1,809.1,0.0,4.5,False,1
+SIM002528,Delhi-Chandigarh,Partner,4,649,7,2596,True,Schedule change,120,90,2336.4,2336.4,0.0,2.2,False,0
+SIM002531,Delhi-Dehradun,App,1,499,7,499,True,Passenger plan change,12,50,249.5,249.5,0.0,5.2,True,2
+SIM002542,Delhi-Chandigarh,App,1,699,26,699,True,Passenger plan change,30,75,524.25,699.0,174.75,6.0,True,2
+SIM002546,Jaipur-Udaipur,App,4,699,7,2796,True,Passenger plan change,60,90,2516.4,2516.4,0.0,3.8,False,0
+SIM002550,Jaipur-Udaipur,App,3,699,19,2097,True,Schedule change,30,75,1572.75,1572.75,0.0,8.0,True,1
+SIM002591,Jaipur-Udaipur,App,3,549,15,1647,True,Schedule change,30,75,1235.25,1235.25,0.0,1.3,False,0
+SIM002605,Delhi-Lucknow,Web,3,499,6,1497,True,Passenger plan change,12,50,748.5,748.5,0.0,4.8,False,1
+SIM002611,Delhi-Lucknow,Web,3,499,21,1497,True,Payment failed after booking,6,100,1497.0,1497.0,0.0,2.3,False,1
+SIM002648,Delhi-Jaipur,App,3,899,5,2697,True,Passenger plan change,60,90,2427.3,2427.3,0.0,6.8,True,3
+SIM002663,Delhi-Agra,App,3,649,6,1947,True,Passenger plan change,12,50,973.5,973.5,0.0,9.6,True,2
+SIM002676,Delhi-Agra,App,4,649,13,2596,True,Passenger plan change,240,90,2336.4,2336.4,0.0,8.5,True,2
+SIM002680,Jaipur-Udaipur,App,2,649,14,1298,True,Passenger plan change,60,90,1168.2,1168.2,0.0,4.9,False,1
+SIM002690,Delhi-Agra,App,3,449,9,1347,True,Passenger plan change,60,90,1212.3,1212.3,0.0,6.2,True,2
+SIM002694,Delhi-Agra,App,4,549,6,2196,True,Passenger plan change,30,75,1647.0,1647.0,0.0,2.6,False,0
+SIM002700,Delhi-Dehradun,Web,1,449,5,449,True,Passenger plan change,6,25,112.25,112.25,0.0,2.1,False,1
+SIM002703,Delhi-Jaipur,App,1,499,14,499,True,Operator cancelled trip,6,100,499.0,499.0,0.0,7.6,True,2
+SIM002716,Delhi-Dehradun,Web,4,449,24,1796,True,Passenger plan change,12,50,898.0,898.0,0.0,3.8,False,1
+SIM002727,Delhi-Chandigarh,App,3,699,1,2097,True,Operator cancelled trip,120,100,2097.0,2097.0,0.0,7.0,True,1
+SIM002735,Delhi-Jaipur,App,1,699,18,699,True,Passenger plan change,30,75,524.25,524.25,0.0,3.7,False,0
+SIM002743,Delhi-Jaipur,App,2,899,6,1798,True,Passenger plan change,30,75,1348.5,1348.5,0.0,4.3,False,1
+SIM002768,Jaipur-Udaipur,App,2,699,23,1398,True,Schedule change,60,90,1258.2,1258.2,0.0,9.1,True,2
+SIM002787,Delhi-Agra,App,1,449,25,449,True,Passenger plan change,60,90,404.1,404.1,0.0,5.3,True,3
+SIM002795,Jaipur-Udaipur,App,4,649,0,2596,True,Passenger plan change,30,75,1947.0,2596.0,649.0,2.4,False,0
+SIM002802,Delhi-Lucknow,Web,4,449,20,1796,True,Payment failed after booking,12,100,1796.0,1796.0,0.0,7.8,True,2
+SIM002814,Delhi-Dehradun,App,1,649,25,649,True,Passenger plan change,2,0,0.0,0.0,0.0,1.9,False,0
+SIM002815,Delhi-Chandigarh,App,3,699,2,2097,True,Passenger plan change,30,75,1572.75,1572.75,0.0,3.6,False,1
+SIM002819,Delhi-Chandigarh,Partner,3,899,20,2697,True,Schedule change,60,90,2427.3,2427.3,0.0,1.5,False,1
+SIM002824,Delhi-Dehradun,App,3,499,4,1497,True,Passenger plan change,12,50,748.5,748.5,0.0,8.0,True,2
+SIM002845,Delhi-Agra,Web,2,499,5,998,True,Schedule change,2,0,0.0,0.0,0.0,1.0,False,1
+SIM002855,Delhi-Dehradun,Web,3,549,2,1647,True,Passenger plan change,120,90,1482.3,1482.3,0.0,1.6,False,0
+SIM002865,Delhi-Lucknow,Web,3,649,4,1947,True,Schedule change,60,90,1752.3,1752.3,0.0,8.0,True,3
+SIM002868,Delhi-Lucknow,Web,2,699,19,1398,True,Passenger plan change,30,75,1048.5,1398.0,349.5,2.2,False,0
+SIM002873,Delhi-Jaipur,Web,1,899,9,899,True,Operator cancelled trip,30,100,899.0,899.0,0.0,1.2,False,0
+SIM002901,Delhi-Agra,Partner,3,449,7,1347,True,Passenger plan change,60,90,1212.3,1212.3,0.0,3.1,False,0
+SIM002918,Delhi-Jaipur,App,3,899,6,2697,True,Schedule change,2,0,0.0,2697.0,2697.0,4.5,False,0
+SIM002923,Delhi-Chandigarh,Partner,3,549,11,1647,True,Passenger plan change,30,75,1235.25,1235.25,0.0,5.3,True,2
+SIM002924,Delhi-Chandigarh,App,2,499,3,998,True,Payment failed after booking,30,100,998.0,998.0,0.0,4.4,False,0
+SIM002925,Jaipur-Udaipur,Web,2,449,12,898,True,Passenger plan change,12,50,449.0,449.0,0.0,9.0,True,2
+SIM002930,Jaipur-Udaipur,App,1,649,18,649,True,Payment failed after booking,12,100,649.0,649.0,0.0,3.4,False,0
+SIM002944,Jaipur-Udaipur,Partner,3,449,3,1347,True,Schedule change,30,75,1010.25,1010.25,0.0,3.2,False,0
+SIM002945,Delhi-Dehradun,Web,2,899,10,1798,True,Passenger plan change,60,90,1618.2,1618.2,0.0,6.6,True,1
+SIM002956,Delhi-Agra,Web,3,699,27,2097,True,Payment failed after booking,12,100,2097.0,2097.0,0.0,7.8,True,1
+SIM002957,Delhi-Lucknow,Web,3,699,25,2097,True,Operator cancelled trip,6,100,2097.0,2097.0,0.0,9.1,True,2
+SIM002960,Jaipur-Udaipur,Web,2,699,22,1398,True,Passenger plan change,120,90,1258.2,1258.2,0.0,1.9,False,0
+SIM002966,Delhi-Dehradun,Web,4,549,3,2196,True,Schedule change,6,25,549.0,549.0,0.0,2.6,False,1
+SIM002968,Delhi-Dehradun,App,1,449,3,449,True,Passenger plan change,2,0,0.0,0.0,0.0,0.6,False,0
+SIM002971,Delhi-Lucknow,App,2,649,28,1298,True,Payment failed after booking,6,100,1298.0,1298.0,0.0,1.4,False,0
+SIM002978,Delhi-Dehradun,Partner,3,899,2,2697,True,Passenger plan change,60,90,2427.3,2427.3,0.0,3.0,False,0
+SIM002983,Delhi-Dehradun,App,4,549,17,2196,True,Passenger plan change,30,75,1647.0,1647.0,0.0,2.4,False,0
+SIM002984,Delhi-Chandigarh,Web,3,549,9,1647,True,Schedule change,12,50,823.5,823.5,0.0,6.5,True,2
+SIM002993,Delhi-Agra,App,4,899,11,3596,True,Passenger plan change,12,50,1798.0,1798.0,0.0,5.7,True,2
+SIM002994,Delhi-Agra,Web,1,899,19,899,True,Schedule change,30,75,674.25,674.25,0.0,4.0,False,0
+SIM003006,Delhi-Dehradun,App,1,449,12,449,True,Schedule change,12,50,224.5,224.5,0.0,6.7,True,3
+SIM003019,Delhi-Chandigarh,App,1,499,8,499,True,Passenger plan change,12,50,249.5,199.6,-49.9,5.5,True,1
+SIM003023,Delhi-Lucknow,Web,2,499,7,998,True,Passenger plan change,12,50,499.0,499.0,0.0,0.5,False,0
+SIM003024,Delhi-Agra,App,3,699,13,2097,True,Schedule change,240,90,1887.3,1887.3,0.0,5.1,True,1
+SIM003028,Delhi-Agra,App,4,699,4,2796,True,Operator cancelled trip,6,100,2796.0,2796.0,0.0,8.3,True,3
+SIM003034,Delhi-Agra,Web,3,449,27,1347,True,Passenger plan change,30,75,1010.25,1010.25,0.0,3.3,False,0
+SIM003042,Delhi-Jaipur,App,1,499,24,499,True,Operator cancelled trip,6,100,499.0,499.0,0.0,3.0,False,1
+SIM003043,Jaipur-Udaipur,App,3,499,8,1497,True,Passenger plan change,240,90,1347.3,1347.3,0.0,1.8,False,0
+SIM003049,Delhi-Dehradun,App,4,499,4,1996,True,Payment failed after booking,12,100,1996.0,1996.0,0.0,3.9,False,0
+SIM003056,Delhi-Dehradun,Web,2,649,20,1298,True,Payment failed after booking,30,100,1298.0,1298.0,0.0,3.1,False,0
+SIM003058,Delhi-Dehradun,Web,2,899,28,1798,True,Passenger plan change,60,90,1618.2,1618.2,0.0,6.6,True,3
+SIM003060,Delhi-Chandigarh,Web,3,499,25,1497,True,Schedule change,12,50,748.5,748.5,0.0,3.1,False,0
+SIM003077,Delhi-Dehradun,Partner,2,549,15,1098,True,Passenger plan change,30,75,823.5,823.5,0.0,7.6,True,1
+SIM003086,Delhi-Lucknow,App,1,649,14,649,True,Passenger plan change,60,90,584.1,584.1,0.0,2.1,False,0
+SIM003097,Delhi-Jaipur,Web,3,699,5,2097,True,Schedule change,6,25,524.25,524.25,0.0,2.3,False,0
+SIM003107,Delhi-Chandigarh,App,2,499,1,998,True,Payment failed after booking,120,100,998.0,998.0,0.0,2.9,False,0
+SIM003113,Delhi-Jaipur,App,4,699,1,2796,True,Payment failed after booking,240,100,2796.0,2796.0,0.0,3.7,False,0
+SIM003146,Delhi-Agra,Web,2,449,4,898,True,Payment failed after booking,12,100,898.0,898.0,0.0,2.7,False,1
+SIM003152,Delhi-Jaipur,Web,2,699,11,1398,True,Passenger plan change,60,90,1258.2,1258.2,0.0,5.8,True,1
+SIM003161,Delhi-Chandigarh,App,4,549,25,2196,True,Payment failed after booking,30,100,2196.0,2196.0,0.0,2.6,False,0
+SIM003173,Delhi-Dehradun,App,3,449,30,1347,True,Schedule change,30,75,1010.25,1010.25,0.0,0.5,False,0
+SIM003182,Delhi-Chandigarh,Web,4,649,2,2596,True,Payment failed after booking,12,100,2596.0,2596.0,0.0,0.5,False,0
+SIM003190,Delhi-Dehradun,App,3,549,11,1647,True,Schedule change,12,50,823.5,823.5,0.0,2.0,False,0
+SIM003195,Delhi-Jaipur,App,2,549,18,1098,True,Passenger plan change,12,50,549.0,549.0,0.0,2.5,False,0
+SIM003197,Jaipur-Udaipur,App,2,899,5,1798,True,Passenger plan change,6,25,449.5,449.5,0.0,2.1,False,0
+SIM003204,Delhi-Dehradun,App,2,499,8,998,True,Operator cancelled trip,12,100,998.0,998.0,0.0,5.8,True,1
+SIM003206,Delhi-Chandigarh,Web,1,499,15,499,True,Schedule change,240,90,449.1,449.1,0.0,4.2,False,0
+SIM003237,Delhi-Agra,App,1,549,6,549,True,Passenger plan change,60,90,494.1,494.1,0.0,2.8,False,0
+SIM003241,Delhi-Agra,Web,4,549,22,2196,True,Schedule change,12,50,1098.0,1098.0,0.0,4.7,False,0
+SIM003244,Delhi-Jaipur,Partner,4,699,27,2796,True,Passenger plan change,60,90,2516.4,2516.4,0.0,4.1,False,0
+SIM003248,Delhi-Dehradun,Web,4,549,2,2196,True,Payment failed after booking,6,100,2196.0,2196.0,0.0,2.4,False,0
+SIM003253,Delhi-Chandigarh,App,4,499,0,1996,True,Passenger plan change,30,75,1497.0,1497.0,0.0,2.9,False,0
+SIM003254,Delhi-Dehradun,App,1,499,14,499,True,Operator cancelled trip,30,100,499.0,499.0,0.0,9.7,True,3
+SIM003255,Jaipur-Udaipur,App,1,449,11,449,True,Passenger plan change,2,0,0.0,0.0,0.0,1.4,False,0
+SIM003256,Delhi-Lucknow,App,2,449,5,898,True,Schedule change,120,90,808.2,808.2,0.0,4.3,False,0
+SIM003258,Jaipur-Udaipur,App,3,449,26,1347,True,Passenger plan change,30,75,1010.25,1010.25,0.0,2.5,False,0
+SIM003267,Delhi-Agra,Partner,4,699,12,2796,True,Passenger plan change,240,90,2516.4,2516.4,0.0,3.9,False,0
+SIM003270,Delhi-Agra,Partner,3,499,9,1497,True,Schedule change,240,90,1347.3,1347.3,0.0,0.5,False,1
+SIM003273,Delhi-Dehradun,Partner,3,699,0,2097,True,Operator cancelled trip,30,100,2097.0,2097.0,0.0,9.7,True,2
+SIM003283,Delhi-Chandigarh,Web,2,699,15,1398,True,Passenger plan change,240,90,1258.2,1258.2,0.0,2.5,False,0
+SIM003284,Jaipur-Udaipur,App,4,449,3,1796,True,Operator cancelled trip,12,100,1796.0,1796.0,0.0,6.3,True,3
+SIM003290,Jaipur-Udaipur,Web,2,899,20,1798,True,Passenger plan change,30,75,1348.5,1348.5,0.0,5.4,True,2
+SIM003296,Delhi-Lucknow,Partner,2,649,2,1298,True,Passenger plan change,6,25,324.5,324.5,0.0,4.9,False,0
+SIM003299,Delhi-Jaipur,App,1,699,28,699,True,Passenger plan change,12,50,349.5,279.6,-69.9,4.3,False,0
+SIM003319,Delhi-Dehradun,Web,4,499,10,1996,True,Passenger plan change,30,75,1497.0,1497.0,0.0,4.0,False,0
+SIM003334,Delhi-Agra,Web,4,899,6,3596,True,Operator cancelled trip,120,100,3596.0,3596.0,0.0,7.1,True,1
+SIM003336,Delhi-Lucknow,App,4,649,7,2596,True,Passenger plan change,30,75,1947.0,1947.0,0.0,0.5,False,0
+SIM003339,Delhi-Agra,App,3,699,19,2097,True,Payment failed after booking,30,100,2097.0,2097.0,0.0,2.3,False,0
+SIM003346,Delhi-Jaipur,Web,4,649,0,2596,True,Passenger plan change,12,50,1298.0,1298.0,0.0,4.4,False,0
+SIM003349,Delhi-Dehradun,App,4,449,19,1796,True,Passenger plan change,240,90,1616.4,1616.4,0.0,4.1,False,1
+SIM003352,Delhi-Agra,App,2,499,5,998,True,Passenger plan change,30,75,748.5,748.5,0.0,4.8,False,0
+SIM003360,Jaipur-Udaipur,App,4,899,22,3596,True,Schedule change,12,50,1798.0,1798.0,0.0,5.0,False,0
+SIM003364,Delhi-Agra,App,2,449,1,898,True,Passenger plan change,60,90,808.2,808.2,0.0,3.2,False,0
+SIM003365,Delhi-Chandigarh,Web,4,499,3,1996,True,Schedule change,60,90,1796.4,1796.4,0.0,2.3,False,0
+SIM003383,Delhi-Agra,App,3,649,27,1947,True,Schedule change,30,75,1460.25,1168.2,-292.05,1.3,False,0
+SIM003395,Delhi-Lucknow,App,2,649,27,1298,True,Schedule change,240,90,1168.2,1168.2,0.0,0.9,False,0
+SIM003398,Jaipur-Udaipur,App,1,499,12,499,True,Passenger plan change,30,75,374.25,374.25,0.0,3.9,False,1
+SIM003400,Delhi-Chandigarh,App,3,899,21,2697,True,Passenger plan change,6,25,674.25,539.4,-134.85,4.0,False,0
+SIM003402,Delhi-Jaipur,App,2,899,8,1798,True,Passenger plan change,2,0,0.0,0.0,0.0,0.5,False,0
+SIM003403,Delhi-Dehradun,Web,2,899,10,1798,True,Schedule change,6,25,449.5,449.5,0.0,6.5,True,1
+SIM003409,Delhi-Chandigarh,App,3,449,3,1347,True,Schedule change,12,50,673.5,673.5,0.0,2.3,False,0
+SIM003410,Jaipur-Udaipur,App,1,499,19,499,True,Passenger plan change,60,90,449.1,449.1,0.0,4.0,False,0
+SIM003430,Delhi-Agra,App,4,549,8,2196,True,Passenger plan change,6,25,549.0,549.0,0.0,1.3,False,0
+SIM003431,Delhi-Chandigarh,App,3,899,22,2697,True,Passenger plan change,30,75,2022.75,2022.75,0.0,2.2,False,0
+SIM003437,Delhi-Agra,Partner,3,699,8,2097,True,Passenger plan change,12,50,1048.5,1048.5,0.0,7.2,True,2
+SIM003438,Delhi-Lucknow,App,3,449,1,1347,True,Schedule change,30,75,1010.25,1010.25,0.0,2.1,False,0
+SIM003439,Delhi-Lucknow,Partner,1,899,22,899,True,Operator cancelled trip,60,100,899.0,899.0,0.0,10.0,True,2
+SIM003452,Delhi-Chandigarh,Web,1,899,24,899,True,Passenger plan change,12,50,449.5,449.5,0.0,1.9,False,1
+SIM003453,Jaipur-Udaipur,App,4,649,16,2596,True,Operator cancelled trip,6,100,2596.0,2596.0,0.0,6.4,True,1
+SIM003471,Jaipur-Udaipur,App,4,449,6,1796,True,Payment failed after booking,60,100,1796.0,1796.0,0.0,3.5,False,1
+SIM003472,Jaipur-Udaipur,Partner,1,499,16,499,True,Operator cancelled trip,12,100,499.0,499.0,0.0,7.2,True,2
+SIM003473,Delhi-Jaipur,Web,2,449,25,898,True,Passenger plan change,30,75,673.5,673.5,0.0,3.4,False,0
+SIM003474,Delhi-Agra,App,4,699,7,2796,True,Passenger plan change,12,50,1398.0,1398.0,0.0,6.8,True,1
+SIM003482,Delhi-Jaipur,Web,2,899,10,1798,True,Passenger plan change,12,50,899.0,899.0,0.0,8.1,True,1
+SIM003530,Delhi-Lucknow,App,2,549,15,1098,True,Passenger plan change,2,0,0.0,0.0,0.0,3.5,False,1
+SIM003536,Jaipur-Udaipur,App,4,699,23,2796,True,Operator cancelled trip,12,100,2796.0,2796.0,0.0,7.6,True,3
+SIM003539,Delhi-Jaipur,App,2,549,0,1098,True,Passenger plan change,30,75,823.5,823.5,0.0,6.5,True,2
+SIM003554,Delhi-Lucknow,App,2,899,15,1798,True,Schedule change,30,75,1348.5,1348.5,0.0,3.8,False,0
+SIM003558,Delhi-Dehradun,App,1,649,4,649,True,Passenger plan change,6,25,162.25,649.0,486.75,3.3,False,0
+SIM003571,Delhi-Agra,App,1,449,4,449,True,Passenger plan change,120,90,404.1,404.1,0.0,5.6,True,3
+SIM003579,Jaipur-Udaipur,Web,2,649,17,1298,True,Passenger plan change,30,75,973.5,973.5,0.0,0.7,False,0
+SIM003589,Delhi-Agra,App,4,499,19,1996,True,Passenger plan change,30,75,1497.0,1497.0,0.0,3.8,False,0
+SIM003604,Delhi-Dehradun,Web,1,499,9,499,True,Passenger plan change,60,90,449.1,449.1,0.0,0.6,False,1
+SIM003660,Delhi-Dehradun,Web,4,899,0,3596,True,Passenger plan change,60,90,3236.4,3236.4,0.0,6.4,True,2
+SIM003663,Delhi-Jaipur,App,4,899,16,3596,True,Passenger plan change,60,90,3236.4,3236.4,0.0,7.1,True,1
+SIM003672,Delhi-Agra,App,4,899,19,3596,True,Passenger plan change,6,25,899.0,899.0,0.0,3.3,False,0
+SIM003693,Delhi-Chandigarh,App,1,649,7,649,True,Passenger plan change,30,75,486.75,486.75,0.0,7.9,True,3
+SIM003703,Jaipur-Udaipur,App,1,499,30,499,True,Passenger plan change,60,90,449.1,449.1,0.0,7.7,True,3
+SIM003726,Delhi-Jaipur,App,1,449,1,449,True,Passenger plan change,240,90,404.1,404.1,0.0,0.9,False,0
+SIM003737,Delhi-Lucknow,App,3,549,28,1647,True,Passenger plan change,2,0,0.0,0.0,0.0,5.6,True,2
+SIM003740,Delhi-Jaipur,App,2,899,13,1798,True,Passenger plan change,60,90,1618.2,1618.2,0.0,6.8,True,3
+SIM003744,Delhi-Chandigarh,App,3,899,28,2697,True,Schedule change,240,90,2427.3,2427.3,0.0,6.3,True,2
+SIM003751,Delhi-Agra,App,1,549,7,549,True,Passenger plan change,12,50,274.5,274.5,0.0,3.9,False,0
+SIM003755,Delhi-Lucknow,App,4,549,24,2196,True,Passenger plan change,12,50,1098.0,1098.0,0.0,3.1,False,0
+SIM003773,Delhi-Lucknow,Web,3,549,17,1647,True,Passenger plan change,6,25,411.75,411.75,0.0,4.1,False,0
+SIM003774,Delhi-Agra,App,3,499,14,1497,True,Payment failed after booking,30,100,1497.0,1497.0,0.0,4.7,False,1
+SIM003776,Delhi-Agra,Partner,3,699,28,2097,True,Passenger plan change,60,90,1887.3,1887.3,0.0,5.4,True,2
+SIM003777,Delhi-Jaipur,App,1,899,1,899,True,Schedule change,60,90,809.1,809.1,0.0,10.4,True,3
+SIM003783,Jaipur-Udaipur,App,1,899,18,899,True,Passenger plan change,60,90,809.1,809.1,0.0,2.4,False,0
+SIM003793,Delhi-Chandigarh,Web,2,449,22,898,True,Passenger plan change,6,25,224.5,224.5,0.0,8.7,True,2
+SIM003795,Delhi-Jaipur,Partner,2,649,11,1298,True,Passenger plan change,12,50,649.0,649.0,0.0,7.7,True,2
+SIM003813,Delhi-Dehradun,App,3,699,2,2097,True,Payment failed after booking,6,100,2097.0,2097.0,0.0,6.8,True,1
+SIM003841,Delhi-Agra,Web,1,699,27,699,True,Passenger plan change,6,25,174.75,174.75,0.0,5.2,True,3
+SIM003852,Jaipur-Udaipur,App,2,499,28,998,True,Passenger plan change,6,25,249.5,249.5,0.0,5.2,True,2
+SIM003858,Delhi-Dehradun,Partner,2,699,16,1398,True,Passenger plan change,12,50,699.0,699.0,0.0,5.5,True,3
+SIM003860,Delhi-Agra,Partner,4,649,20,2596,True,Passenger plan change,240,90,2336.4,2336.4,0.0,3.9,False,1
+SIM003864,Delhi-Dehradun,App,4,449,14,1796,True,Passenger plan change,60,90,1616.4,1616.4,0.0,4.3,False,0
+SIM003869,Jaipur-Udaipur,Web,4,449,30,1796,True,Passenger plan change,60,90,1616.4,1616.4,0.0,2.8,False,1
+SIM003874,Delhi-Lucknow,Web,2,699,11,1398,True,Passenger plan change,6,25,349.5,349.5,0.0,6.7,True,3
+SIM003882,Delhi-Lucknow,App,4,499,9,1996,True,Operator cancelled trip,12,100,1996.0,1996.0,0.0,5.5,True,3
+SIM003884,Delhi-Lucknow,App,2,499,5,998,True,Passenger plan change,2,0,0.0,0.0,0.0,3.8,False,1
+SIM003887,Jaipur-Udaipur,Web,1,899,13,899,True,Passenger plan change,240,90,809.1,809.1,0.0,1.2,False,0
+SIM003911,Jaipur-Udaipur,Web,3,699,6,2097,True,Payment failed after booking,60,100,2097.0,2097.0,0.0,7.6,True,1
+SIM003920,Delhi-Jaipur,App,1,699,22,699,True,Passenger plan change,12,50,349.5,349.5,0.0,4.0,False,1
+SIM003922,Delhi-Dehradun,App,2,499,10,998,True,Passenger plan change,60,90,898.2,898.2,0.0,6.1,True,2
+SIM003949,Delhi-Jaipur,App,4,499,16,1996,True,Payment failed after booking,60,100,1996.0,1996.0,0.0,0.7,False,0
+SIM003951,Delhi-Jaipur,App,4,549,17,2196,True,Passenger plan change,120,90,1976.4,1976.4,0.0,8.0,True,3
+SIM003952,Delhi-Dehradun,App,2,699,25,1398,True,Passenger plan change,30,75,1048.5,1048.5,0.0,5.4,True,2
+SIM003956,Jaipur-Udaipur,Web,3,899,23,2697,True,Schedule change,60,90,2427.3,2427.3,0.0,3.6,False,0
+SIM003966,Jaipur-Udaipur,App,2,549,19,1098,True,Operator cancelled trip,30,100,1098.0,1098.0,0.0,5.2,True,1
+SIM003967,Delhi-Lucknow,Web,4,549,17,2196,True,Schedule change,30,75,1647.0,1647.0,0.0,5.8,True,1
+SIM003972,Delhi-Chandigarh,Partner,4,549,0,2196,True,Passenger plan change,6,25,549.0,549.0,0.0,0.5,False,0
+SIM003984,Delhi-Jaipur,Web,1,449,12,449,True,Passenger plan change,30,75,336.75,336.75,0.0,4.1,False,0
+SIM003989,Jaipur-Udaipur,App,4,549,16,2196,True,Passenger plan change,12,50,1098.0,878.4,-219.6,8.9,True,1
+SIM003992,Delhi-Chandigarh,Partner,4,649,17,2596,True,Schedule change,120,90,2336.4,2336.4,0.0,6.2,True,2
+SIM003993,Delhi-Dehradun,Partner,4,649,23,2596,True,Passenger plan change,60,90,2336.4,2336.4,0.0,7.9,True,2
+SIM003998,Delhi-Chandigarh,App,3,549,14,1647,True,Passenger plan change,12,50,823.5,823.5,0.0,4.8,False,1
+SIM004001,Delhi-Jaipur,App,3,449,29,1347,True,Passenger plan change,30,75,1010.25,1010.25,0.0,2.4,False,0
+SIM004003,Delhi-Jaipur,App,3,549,28,1647,True,Passenger plan change,12,50,823.5,823.5,0.0,5.1,True,2
+SIM004010,Delhi-Jaipur,App,2,449,20,898,True,Passenger plan change,30,75,673.5,673.5,0.0,2.6,False,0
+SIM004025,Delhi-Chandigarh,Web,2,449,25,898,True,Payment failed after booking,2,100,898.0,898.0,0.0,3.4,False,0
+SIM004033,Delhi-Chandigarh,App,4,699,5,2796,True,Passenger plan change,2,0,0.0,0.0,0.0,1.0,False,0
+SIM004040,Delhi-Agra,App,1,549,14,549,True,Operator cancelled trip,2,100,549.0,549.0,0.0,7.4,True,1
+SIM004041,Delhi-Dehradun,Web,4,449,19,1796,True,Payment failed after booking,12,100,1796.0,1796.0,0.0,4.7,False,1
+SIM004048,Delhi-Dehradun,Partner,1,449,16,449,True,Passenger plan change,240,90,404.1,404.1,0.0,6.4,True,1
+SIM004054,Delhi-Dehradun,App,3,699,7,2097,True,Schedule change,12,50,1048.5,1048.5,0.0,3.6,False,0
+SIM004063,Delhi-Agra,App,3,499,1,1497,True,Passenger plan change,60,90,1347.3,1347.3,0.0,4.6,False,0
+SIM004065,Delhi-Dehradun,Web,4,449,27,1796,True,Passenger plan change,30,75,1347.0,1347.0,0.0,3.8,False,0
+SIM004070,Delhi-Agra,App,3,549,9,1647,True,Passenger plan change,2,0,0.0,0.0,0.0,2.8,False,0
+SIM004092,Delhi-Chandigarh,App,3,449,17,1347,True,Passenger plan change,30,75,1010.25,1010.25,0.0,1.1,False,0
+SIM004093,Jaipur-Udaipur,Partner,3,449,21,1347,True,Payment failed after booking,12,100,1347.0,1347.0,0.0,0.5,False,0
+SIM004097,Jaipur-Udaipur,Web,4,499,1,1996,True,Schedule change,2,0,0.0,0.0,0.0,8.2,True,2
+SIM004112,Jaipur-Udaipur,App,3,699,13,2097,True,Schedule change,60,90,1887.3,1887.3,0.0,4.5,False,0
+SIM004121,Delhi-Lucknow,App,1,699,27,699,True,Passenger plan change,6,25,174.75,174.75,0.0,2.3,False,0
+SIM004122,Jaipur-Udaipur,Partner,1,699,29,699,True,Passenger plan change,60,90,629.1,629.1,0.0,2.6,False,0
+SIM004144,Delhi-Lucknow,Web,1,449,27,449,True,Passenger plan change,6,25,112.25,449.0,336.75,8.5,True,3
+SIM004146,Delhi-Agra,App,1,649,17,649,True,Passenger plan change,12,50,324.5,324.5,0.0,0.8,False,0
+SIM004154,Delhi-Chandigarh,Web,3,899,22,2697,True,Passenger plan change,60,90,2427.3,2427.3,0.0,4.2,False,0
+SIM004169,Delhi-Chandigarh,App,4,899,10,3596,True,Operator cancelled trip,2,100,3596.0,3596.0,0.0,6.1,True,3
+SIM004174,Delhi-Chandigarh,Partner,3,549,3,1647,True,Schedule change,120,90,1482.3,1482.3,0.0,5.2,True,2
+SIM004176,Jaipur-Udaipur,Partner,3,549,10,1647,True,Passenger plan change,30,75,1235.25,1235.25,0.0,2.8,False,0
+SIM004178,Delhi-Chandigarh,App,3,649,19,1947,True,Passenger plan change,60,90,1752.3,1752.3,0.0,9.1,True,1
+SIM004179,Delhi-Lucknow,Partner,2,649,4,1298,True,Passenger plan change,120,90,1168.2,1168.2,0.0,2.2,False,0
+SIM004185,Delhi-Jaipur,Web,4,899,24,3596,True,Passenger plan change,240,90,3236.4,3236.4,0.0,4.9,False,0
+SIM004194,Delhi-Jaipur,Web,3,699,18,2097,True,Passenger plan change,60,90,1887.3,1887.3,0.0,5.0,False,0
+SIM004197,Delhi-Agra,App,2,449,13,898,True,Passenger plan change,30,75,673.5,673.5,0.0,8.7,True,3
+SIM004198,Delhi-Chandigarh,App,3,449,0,1347,True,Passenger plan change,2,0,0.0,0.0,0.0,11.6,True,1
+SIM004204,Delhi-Chandigarh,App,1,449,5,449,True,Passenger plan change,60,90,404.1,404.1,0.0,3.8,False,0
+SIM004209,Delhi-Dehradun,Web,4,699,13,2796,True,Passenger plan change,30,75,2097.0,2097.0,0.0,3.3,False,0
+SIM004219,Delhi-Lucknow,App,4,449,17,1796,True,Passenger plan change,12,50,898.0,898.0,0.0,4.6,False,0
+SIM004231,Delhi-Lucknow,App,4,699,24,2796,True,Passenger plan change,240,90,2516.4,2516.4,0.0,5.7,True,3
+SIM004235,Delhi-Jaipur,App,3,899,9,2697,True,Passenger plan change,30,75,2022.75,2022.75,0.0,3.2,False,0
+SIM004236,Delhi-Jaipur,App,1,899,15,899,True,Passenger plan change,30,75,674.25,674.25,0.0,3.4,False,0
+SIM004247,Delhi-Lucknow,Web,1,899,27,899,True,Passenger plan change,30,75,674.25,674.25,0.0,2.3,False,0
+SIM004257,Delhi-Jaipur,App,2,549,21,1098,True,Schedule change,60,90,988.2,988.2,0.0,0.8,False,0
+SIM004263,Delhi-Dehradun,App,3,899,5,2697,True,Passenger plan change,60,90,2427.3,2427.3,0.0,3.9,False,1
+SIM004264,Delhi-Lucknow,App,1,499,11,499,True,Passenger plan change,12,50,249.5,249.5,0.0,2.0,False,0
+SIM004267,Jaipur-Udaipur,App,4,899,10,3596,True,Passenger plan change,12,50,1798.0,1798.0,0.0,4.1,False,0
+SIM004284,Jaipur-Udaipur,App,4,699,26,2796,True,Passenger plan change,30,75,2097.0,2097.0,0.0,8.0,True,3
+SIM004290,Jaipur-Udaipur,App,3,549,12,1647,True,Passenger plan change,120,90,1482.3,1482.3,0.0,2.6,False,0
+SIM004295,Delhi-Dehradun,App,2,899,14,1798,True,Passenger plan change,60,90,1618.2,1618.2,0.0,2.6,False,0
+SIM004307,Delhi-Agra,App,4,899,25,3596,True,Payment failed after booking,30,100,3596.0,2876.8,-719.2,2.1,False,0
+SIM004314,Delhi-Dehradun,App,4,449,1,1796,True,Passenger plan change,60,90,1616.4,1616.4,0.0,0.8,False,0
+SIM004315,Jaipur-Udaipur,App,3,699,4,2097,True,Passenger plan change,120,90,1887.3,1887.3,0.0,4.0,False,0
+SIM004352,Delhi-Dehradun,App,3,699,7,2097,True,Payment failed after booking,60,100,2097.0,2097.0,0.0,4.1,False,0
+SIM004354,Delhi-Dehradun,App,2,649,8,1298,True,Passenger plan change,12,50,649.0,649.0,0.0,4.1,False,0
+SIM004357,Delhi-Agra,App,3,899,8,2697,True,Payment failed after booking,120,100,2697.0,2697.0,0.0,3.4,False,0
+SIM004360,Jaipur-Udaipur,App,1,499,15,499,True,Passenger plan change,30,75,374.25,374.25,0.0,6.2,True,1
+SIM004383,Delhi-Jaipur,Web,3,499,3,1497,True,Payment failed after booking,240,100,1497.0,1497.0,0.0,4.5,False,1
+SIM004384,Delhi-Chandigarh,App,3,699,1,2097,True,Operator cancelled trip,240,100,2097.0,2097.0,0.0,8.7,True,2
+SIM004389,Delhi-Jaipur,App,2,549,13,1098,True,Passenger plan change,120,90,988.2,988.2,0.0,4.4,False,0
+SIM004401,Delhi-Jaipur,Web,1,899,22,899,True,Schedule change,6,25,224.75,224.75,0.0,0.5,False,1
+SIM004405,Jaipur-Udaipur,Partner,3,899,27,2697,True,Passenger plan change,2,0,0.0,0.0,0.0,0.5,False,0
+SIM004409,Delhi-Lucknow,Partner,1,649,18,649,True,Operator cancelled trip,2,100,649.0,649.0,0.0,6.6,True,2
+SIM004419,Delhi-Jaipur,App,1,499,4,499,True,Operator cancelled trip,30,100,499.0,499.0,0.0,7.2,True,3
+SIM004420,Delhi-Dehradun,Partner,1,699,29,699,True,Payment failed after booking,120,100,699.0,699.0,0.0,4.6,False,0
+SIM004424,Jaipur-Udaipur,Web,4,699,7,2796,True,Passenger plan change,6,25,699.0,699.0,0.0,0.5,False,0
+SIM004428,Jaipur-Udaipur,App,4,899,6,3596,True,Passenger plan change,240,90,3236.4,3236.4,0.0,3.6,False,0
+SIM004430,Delhi-Lucknow,App,3,699,15,2097,True,Passenger plan change,30,75,1572.75,1572.75,0.0,0.5,False,0
+SIM004441,Delhi-Jaipur,Web,4,499,8,1996,True,Operator cancelled trip,30,100,1996.0,1996.0,0.0,6.6,True,1
+SIM004442,Delhi-Dehradun,App,2,449,12,898,True,Payment failed after booking,240,100,898.0,898.0,0.0,5.6,True,3
+SIM004445,Delhi-Dehradun,App,1,499,1,499,True,Passenger plan change,6,25,124.75,124.75,0.0,4.7,False,0
+SIM004453,Delhi-Lucknow,App,2,649,20,1298,True,Passenger plan change,12,50,649.0,649.0,0.0,4.2,False,1
+SIM004456,Delhi-Agra,Partner,2,499,24,998,True,Schedule change,240,90,898.2,898.2,0.0,5.4,True,3
+SIM004473,Delhi-Jaipur,Web,3,449,25,1347,True,Operator cancelled trip,30,100,1347.0,1347.0,0.0,9.8,True,3
+SIM004500,Delhi-Dehradun,Web,4,549,4,2196,True,Passenger plan change,6,25,549.0,549.0,0.0,1.8,False,1
+SIM004506,Delhi-Jaipur,Web,2,649,10,1298,True,Schedule change,12,50,649.0,649.0,0.0,0.5,False,0
+SIM004510,Jaipur-Udaipur,Partner,4,499,7,1996,True,Passenger plan change,30,75,1497.0,1497.0,0.0,4.7,False,0
+SIM004511,Delhi-Jaipur,App,2,899,5,1798,True,Passenger plan change,2,0,0.0,0.0,0.0,4.4,False,0
+SIM004518,Delhi-Lucknow,App,4,549,9,2196,True,Passenger plan change,30,75,1647.0,1647.0,0.0,5.1,True,3
+SIM004522,Delhi-Agra,Web,1,899,21,899,True,Operator cancelled trip,120,100,899.0,899.0,0.0,9.2,True,3
+SIM004526,Delhi-Dehradun,Web,2,549,1,1098,True,Passenger plan change,12,50,549.0,549.0,0.0,6.2,True,2
+SIM004537,Delhi-Chandigarh,App,3,549,20,1647,True,Passenger plan change,60,90,1482.3,1482.3,0.0,10.8,True,2
+SIM004548,Delhi-Chandigarh,Partner,4,449,8,1796,True,Operator cancelled trip,120,100,1796.0,1796.0,0.0,7.1,True,2
+SIM004559,Delhi-Lucknow,App,4,649,17,2596,True,Passenger plan change,30,75,1947.0,1947.0,0.0,3.0,False,0
+SIM004563,Delhi-Agra,Web,1,549,22,549,True,Passenger plan change,30,75,411.75,411.75,0.0,4.1,False,1
+SIM004568,Delhi-Agra,App,1,549,13,549,True,Passenger plan change,60,90,494.1,494.1,0.0,7.0,True,2
+SIM004571,Jaipur-Udaipur,Web,3,649,2,1947,True,Passenger plan change,6,25,486.75,486.75,0.0,1.0,False,0
+SIM004572,Delhi-Chandigarh,Partner,2,649,22,1298,True,Payment failed after booking,60,100,1298.0,1298.0,0.0,3.6,False,0
+SIM004574,Delhi-Chandigarh,Web,4,449,18,1796,True,Operator cancelled trip,30,100,1796.0,1796.0,0.0,6.7,True,1
+SIM004581,Delhi-Chandigarh,App,1,499,27,499,True,Passenger plan change,2,0,0.0,0.0,0.0,2.9,False,1
+SIM004582,Delhi-Chandigarh,App,3,499,22,1497,True,Operator cancelled trip,12,100,1497.0,1497.0,0.0,7.4,True,3
+SIM004603,Delhi-Dehradun,Partner,4,499,22,1996,True,Operator cancelled trip,240,100,1996.0,1996.0,0.0,7.3,True,1
+SIM004619,Delhi-Jaipur,App,3,699,26,2097,True,Schedule change,30,75,1572.75,1572.75,0.0,7.7,True,3
+SIM004628,Delhi-Agra,Partner,2,699,28,1398,True,Passenger plan change,30,75,1048.5,838.8,-209.7,5.1,True,2
+SIM004634,Delhi-Agra,Web,4,499,20,1996,True,Schedule change,60,90,1796.4,1437.12,-359.28,5.3,True,1
+SIM004664,Delhi-Dehradun,App,1,699,2,699,True,Operator cancelled trip,12,100,699.0,699.0,0.0,8.3,True,2
+SIM004673,Delhi-Lucknow,App,3,899,25,2697,True,Passenger plan change,12,50,1348.5,1348.5,0.0,7.3,True,3
+SIM004676,Delhi-Chandigarh,App,3,549,2,1647,True,Passenger plan change,30,75,1235.25,1235.25,0.0,4.8,False,0
+SIM004699,Delhi-Dehradun,App,4,899,17,3596,True,Passenger plan change,2,0,0.0,0.0,0.0,5.6,True,3
+SIM004700,Jaipur-Udaipur,App,1,899,21,899,True,Passenger plan change,30,75,674.25,674.25,0.0,6.6,True,1
+SIM004712,Delhi-Dehradun,App,1,549,2,549,True,Passenger plan change,30,75,411.75,411.75,0.0,8.4,True,3
+SIM004715,Delhi-Agra,App,3,649,10,1947,True,Payment failed after booking,12,100,1947.0,1947.0,0.0,1.6,False,0
+SIM004727,Jaipur-Udaipur,App,1,549,1,549,True,Schedule change,120,90,494.1,494.1,0.0,5.9,True,1
+SIM004729,Jaipur-Udaipur,App,1,449,0,449,True,Payment failed after booking,30,100,449.0,449.0,0.0,5.2,True,2
+SIM004730,Delhi-Chandigarh,App,4,449,21,1796,True,Passenger plan change,30,75,1347.0,1347.0,0.0,4.5,False,0
+SIM004739,Delhi-Jaipur,Web,2,499,30,998,True,Passenger plan change,6,25,249.5,249.5,0.0,5.1,True,2
+SIM004756,Delhi-Jaipur,Web,4,549,11,2196,True,Operator cancelled trip,240,100,2196.0,2196.0,0.0,1.1,False,0
+SIM004777,Delhi-Dehradun,Web,1,899,14,899,True,Schedule change,6,25,224.75,224.75,0.0,1.1,False,0
+SIM004784,Delhi-Chandigarh,App,3,699,7,2097,True,Operator cancelled trip,120,100,2097.0,2097.0,0.0,6.0,True,1
+SIM004791,Delhi-Chandigarh,App,1,499,13,499,True,Schedule change,60,90,449.1,449.1,0.0,0.5,False,1
+SIM004801,Delhi-Chandigarh,App,2,499,1,998,True,Passenger plan change,12,50,499.0,499.0,0.0,4.3,False,0
+SIM004819,Delhi-Dehradun,Partner,1,699,12,699,True,Operator cancelled trip,120,100,699.0,699.0,0.0,6.5,True,1
+SIM004822,Jaipur-Udaipur,App,1,899,4,899,True,Schedule change,60,90,809.1,809.1,0.0,5.3,True,2
+SIM004827,Delhi-Agra,Web,3,499,17,1497,True,Passenger plan change,120,90,1347.3,1347.3,0.0,2.0,False,1
+SIM004828,Delhi-Agra,App,2,549,16,1098,True,Payment failed after booking,12,100,1098.0,1098.0,0.0,9.0,True,2
+SIM004829,Delhi-Jaipur,Partner,1,899,15,899,True,Passenger plan change,30,75,674.25,674.25,0.0,0.5,False,0
+SIM004834,Delhi-Chandigarh,Web,3,699,7,2097,True,Passenger plan change,30,75,1572.75,1572.75,0.0,2.6,False,0
+SIM004841,Delhi-Lucknow,App,3,499,20,1497,True,Payment failed after booking,12,100,1497.0,1497.0,0.0,10.3,True,2
+SIM004843,Delhi-Jaipur,Web,2,449,12,898,True,Payment failed after booking,2,100,898.0,898.0,0.0,1.2,False,0
+SIM004856,Jaipur-Udaipur,Web,1,649,18,649,True,Operator cancelled trip,60,100,649.0,649.0,0.0,8.3,True,2
+SIM004864,Delhi-Jaipur,App,4,499,5,1996,True,Passenger plan change,6,25,499.0,499.0,0.0,4.8,False,0
+SIM004878,Jaipur-Udaipur,App,1,499,19,499,True,Payment failed after booking,6,100,499.0,499.0,0.0,2.0,False,0
+SIM004949,Jaipur-Udaipur,Web,4,649,12,2596,True,Passenger plan change,6,25,649.0,649.0,0.0,3.1,False,1
+SIM004956,Delhi-Jaipur,Partner,1,499,6,499,True,Passenger plan change,60,90,449.1,449.1,0.0,0.5,False,1
+SIM004962,Delhi-Chandigarh,App,1,649,4,649,True,Schedule change,60,90,584.1,584.1,0.0,5.7,True,1
+SIM004966,Delhi-Dehradun,Web,4,549,0,2196,True,Operator cancelled trip,60,100,2196.0,2196.0,0.0,8.2,True,2
+SIM004975,Delhi-Dehradun,App,2,449,8,898,True,Operator cancelled trip,30,100,898.0,898.0,0.0,6.2,True,3
+SIM004983,Jaipur-Udaipur,App,3,699,16,2097,True,Operator cancelled trip,30,100,2097.0,2097.0,0.0,6.2,True,2
+SIM004992,Delhi-Chandigarh,App,1,699,5,699,True,Passenger plan change,30,75,524.25,524.25,0.0,4.8,False,0
+SIM005019,Jaipur-Udaipur,App,4,699,22,2796,True,Passenger plan change,60,90,2516.4,2516.4,0.0,7.9,True,2
+SIM005031,Delhi-Dehradun,App,2,699,5,1398,True,Operator cancelled trip,6,100,1398.0,1398.0,0.0,10.7,True,1
+SIM005036,Delhi-Chandigarh,Web,2,449,13,898,True,Passenger plan change,30,75,673.5,673.5,0.0,3.4,False,0
+SIM005037,Delhi-Dehradun,App,4,549,22,2196,True,Passenger plan change,6,25,549.0,549.0,0.0,6.8,True,3
+SIM005043,Delhi-Chandigarh,Partner,4,699,27,2796,True,Schedule change,2,0,0.0,0.0,0.0,5.2,True,3
+SIM005045,Delhi-Agra,Partner,1,699,11,699,True,Operator cancelled trip,12,100,699.0,699.0,0.0,7.0,True,3
+SIM005062,Delhi-Dehradun,Partner,1,899,21,899,True,Schedule change,120,90,809.1,809.1,0.0,5.2,True,3
+SIM005071,Delhi-Chandigarh,Partner,1,699,1,699,True,Passenger plan change,2,0,0.0,0.0,0.0,4.4,False,0
+SIM005074,Delhi-Chandigarh,App,4,549,14,2196,True,Passenger plan change,240,90,1976.4,1976.4,0.0,5.3,True,3
+SIM005088,Jaipur-Udaipur,Web,2,649,23,1298,True,Operator cancelled trip,60,100,1298.0,1298.0,0.0,8.2,True,1
+SIM005091,Jaipur-Udaipur,Web,4,499,12,1996,True,Schedule change,6,25,499.0,499.0,0.0,5.2,True,1
+SIM005092,Delhi-Chandigarh,App,2,649,7,1298,True,Passenger plan change,30,75,973.5,1298.0,324.5,4.6,False,0
+SIM005100,Delhi-Jaipur,Web,4,649,10,2596,True,Operator cancelled trip,6,100,2596.0,2596.0,0.0,5.9,True,1
+SIM005104,Delhi-Chandigarh,App,3,499,0,1497,True,Passenger plan change,12,50,748.5,748.5,0.0,5.0,False,1
+SIM005112,Jaipur-Udaipur,Web,4,899,19,3596,True,Operator cancelled trip,2,100,3596.0,3596.0,0.0,3.2,False,0
+SIM005117,Delhi-Chandigarh,App,4,699,22,2796,True,Passenger plan change,60,90,2516.4,2516.4,0.0,4.6,False,0
+SIM005127,Delhi-Dehradun,App,1,699,6,699,True,Passenger plan change,2,0,0.0,0.0,0.0,4.1,False,0
+SIM005135,Delhi-Lucknow,Web,2,499,11,998,True,Passenger plan change,2,0,0.0,0.0,0.0,5.9,True,1
+SIM005136,Delhi-Agra,App,4,699,6,2796,True,Passenger plan change,120,90,2516.4,2516.4,0.0,0.9,False,1
+SIM005142,Delhi-Lucknow,Web,2,449,26,898,True,Operator cancelled trip,60,100,898.0,898.0,0.0,6.0,True,2
+SIM005147,Delhi-Lucknow,App,4,649,27,2596,True,Passenger plan change,120,90,2336.4,2336.4,0.0,1.1,False,0
+SIM005178,Delhi-Lucknow,App,1,649,10,649,True,Operator cancelled trip,2,100,649.0,649.0,0.0,5.3,True,1
+SIM005180,Delhi-Lucknow,App,2,899,28,1798,True,Passenger plan change,12,50,899.0,899.0,0.0,4.5,False,0
+SIM005184,Jaipur-Udaipur,App,2,449,6,898,True,Payment failed after booking,30,100,898.0,898.0,0.0,4.8,False,0
+SIM005186,Delhi-Jaipur,Partner,2,499,29,998,True,Schedule change,12,50,499.0,499.0,0.0,0.8,False,0
+SIM005187,Jaipur-Udaipur,App,2,649,30,1298,True,Operator cancelled trip,60,100,1298.0,1298.0,0.0,8.2,True,2
+SIM005198,Delhi-Lucknow,Partner,3,649,17,1947,True,Schedule change,30,75,1460.25,1460.25,0.0,2.7,False,0
+SIM005210,Delhi-Agra,Web,2,649,0,1298,True,Schedule change,2,0,0.0,0.0,0.0,8.0,True,3
+SIM005214,Jaipur-Udaipur,App,4,499,18,1996,True,Operator cancelled trip,120,100,1996.0,1996.0,0.0,9.6,True,3
+SIM005229,Delhi-Lucknow,App,2,899,26,1798,True,Passenger plan change,2,0,0.0,0.0,0.0,5.8,True,2
+SIM005242,Delhi-Dehradun,App,1,499,5,499,True,Schedule change,60,90,449.1,449.1,0.0,5.5,True,3
+SIM005254,Delhi-Dehradun,App,1,649,7,649,True,Passenger plan change,60,90,584.1,584.1,0.0,5.1,True,3
+SIM005262,Delhi-Dehradun,App,2,449,24,898,True,Payment failed after booking,120,100,898.0,898.0,0.0,5.8,True,2
+SIM005263,Delhi-Jaipur,App,4,549,14,2196,True,Schedule change,12,50,1098.0,1098.0,0.0,4.7,False,1
+SIM005265,Jaipur-Udaipur,App,1,649,24,649,True,Payment failed after booking,240,100,649.0,649.0,0.0,3.9,False,0
+SIM005266,Delhi-Jaipur,App,1,649,23,649,True,Passenger plan change,12,50,324.5,324.5,0.0,1.3,False,0
+SIM005274,Delhi-Jaipur,Web,4,649,16,2596,True,Passenger plan change,2,0,0.0,0.0,0.0,3.8,False,0
+SIM005281,Delhi-Lucknow,Partner,4,549,12,2196,True,Passenger plan change,2,0,0.0,0.0,0.0,5.4,True,2
+SIM005284,Delhi-Lucknow,Web,3,699,15,2097,True,Passenger plan change,12,50,1048.5,1048.5,0.0,1.7,False,1
+SIM005296,Delhi-Chandigarh,Web,1,499,19,499,True,Schedule change,120,90,449.1,449.1,0.0,5.0,False,0
+SIM005298,Delhi-Agra,App,4,549,2,2196,True,Passenger plan change,240,90,1976.4,1976.4,0.0,0.5,False,1
+SIM005301,Delhi-Agra,App,3,449,22,1347,True,Passenger plan change,2,0,0.0,0.0,0.0,5.8,True,1
+SIM005311,Jaipur-Udaipur,Web,3,649,4,1947,True,Passenger plan change,30,75,1460.25,1460.25,0.0,3.5,False,1
+SIM005321,Delhi-Agra,App,1,549,3,549,True,Operator cancelled trip,6,100,549.0,549.0,0.0,9.6,True,2
+SIM005330,Jaipur-Udaipur,Partner,3,649,16,1947,True,Passenger plan change,60,90,1752.3,1752.3,0.0,6.0,True,1
+SIM005334,Delhi-Agra,Partner,4,449,5,1796,True,Passenger plan change,12,50,898.0,898.0,0.0,5.6,True,3
+SIM005340,Delhi-Chandigarh,Web,1,549,26,549,True,Passenger plan change,6,25,137.25,549.0,411.75,4.9,False,0
+SIM005343,Delhi-Chandigarh,Web,2,499,18,998,True,Schedule change,12,50,499.0,499.0,0.0,0.5,False,1
+SIM005352,Delhi-Lucknow,App,2,899,9,1798,True,Operator cancelled trip,60,100,1798.0,1798.0,0.0,7.2,True,3
+SIM005354,Delhi-Jaipur,Web,2,649,2,1298,True,Passenger plan change,30,75,973.5,973.5,0.0,0.5,False,0
+SIM005361,Delhi-Lucknow,App,1,499,30,499,True,Passenger plan change,240,90,449.1,449.1,0.0,7.5,True,1
+SIM005395,Delhi-Jaipur,App,4,899,28,3596,True,Passenger plan change,240,90,3236.4,3236.4,0.0,3.6,False,1
+SIM005398,Delhi-Chandigarh,Partner,1,899,18,899,True,Passenger plan change,60,90,809.1,809.1,0.0,2.8,False,0
+SIM005402,Delhi-Jaipur,App,3,549,5,1647,True,Schedule change,12,50,823.5,823.5,0.0,5.4,True,3
+SIM005406,Jaipur-Udaipur,Web,3,449,26,1347,True,Schedule change,12,50,673.5,673.5,0.0,5.3,True,3
+SIM005411,Delhi-Jaipur,App,2,549,28,1098,True,Operator cancelled trip,2,100,1098.0,1098.0,0.0,6.5,True,2
+SIM005426,Delhi-Agra,Web,3,499,12,1497,True,Schedule change,6,25,374.25,374.25,0.0,4.1,False,1
+SIM005430,Delhi-Chandigarh,Partner,4,449,5,1796,True,Operator cancelled trip,30,100,1796.0,1796.0,0.0,7.7,True,2
+SIM005446,Delhi-Jaipur,App,1,549,3,549,True,Passenger plan change,12,50,274.5,274.5,0.0,5.9,True,1
+SIM005453,Delhi-Lucknow,App,1,449,14,449,True,Operator cancelled trip,6,100,449.0,449.0,0.0,3.9,False,0
+SIM005462,Delhi-Dehradun,Web,3,649,7,1947,True,Payment failed after booking,60,100,1947.0,1947.0,0.0,2.2,False,0
+SIM005504,Delhi-Lucknow,App,4,699,29,2796,True,Passenger plan change,60,90,2516.4,2516.4,0.0,3.5,False,0
+SIM005505,Delhi-Dehradun,App,1,649,9,649,True,Operator cancelled trip,12,100,649.0,649.0,0.0,3.9,False,0
+SIM005522,Jaipur-Udaipur,App,2,899,11,1798,True,Operator cancelled trip,30,100,1798.0,1798.0,0.0,4.2,False,0
+SIM005541,Delhi-Dehradun,App,1,549,3,549,True,Schedule change,240,90,494.1,494.1,0.0,2.1,False,0
+SIM005558,Delhi-Chandigarh,App,1,549,20,549,True,Passenger plan change,60,90,494.1,395.28,-98.82,2.4,False,0
+SIM005563,Jaipur-Udaipur,Web,4,649,13,2596,True,Passenger plan change,6,25,649.0,649.0,0.0,11.0,True,1
+SIM005566,Delhi-Dehradun,Partner,2,899,30,1798,True,Passenger plan change,60,90,1618.2,1798.0,179.8,4.7,False,0
+SIM005575,Delhi-Lucknow,App,1,649,25,649,True,Payment failed after booking,12,100,649.0,649.0,0.0,4.0,False,0
+SIM005604,Delhi-Agra,App,4,899,6,3596,True,Schedule change,12,50,1798.0,1798.0,0.0,5.9,True,1
+SIM005620,Delhi-Jaipur,App,1,549,8,549,True,Passenger plan change,60,90,494.1,494.1,0.0,1.7,False,0
+SIM005631,Delhi-Agra,App,3,499,26,1497,True,Passenger plan change,30,75,1122.75,898.2,-224.55,4.6,False,0
+SIM005637,Jaipur-Udaipur,Web,1,499,2,499,True,Passenger plan change,2,0,0.0,0.0,0.0,8.5,True,3
+SIM005643,Delhi-Dehradun,App,2,699,11,1398,True,Schedule change,12,50,699.0,699.0,0.0,0.5,False,0
+SIM005648,Delhi-Dehradun,App,2,699,19,1398,True,Passenger plan change,120,90,1258.2,1258.2,0.0,6.2,True,2
+SIM005649,Delhi-Lucknow,App,1,899,27,899,True,Passenger plan change,120,90,809.1,809.1,0.0,3.3,False,0
+SIM005658,Delhi-Agra,App,3,899,4,2697,True,Passenger plan change,60,90,2427.3,2427.3,0.0,1.0,False,0
+SIM005674,Delhi-Jaipur,App,3,499,3,1497,True,Operator cancelled trip,30,100,1497.0,1497.0,0.0,5.3,True,1
+SIM005679,Delhi-Lucknow,App,2,449,5,898,True,Passenger plan change,12,50,449.0,449.0,0.0,7.7,True,1
+SIM005682,Delhi-Dehradun,App,2,699,5,1398,True,Passenger plan change,60,90,1258.2,1258.2,0.0,5.9,True,2
+SIM005714,Delhi-Chandigarh,Partner,2,699,11,1398,True,Passenger plan change,6,25,349.5,349.5,0.0,3.4,False,0
+SIM005732,Delhi-Lucknow,Partner,1,699,11,699,True,Passenger plan change,30,75,524.25,524.25,0.0,0.5,False,1
+SIM005747,Delhi-Agra,App,4,649,11,2596,True,Passenger plan change,6,25,649.0,649.0,0.0,7.7,True,3
+SIM005762,Jaipur-Udaipur,App,4,699,4,2796,True,Schedule change,12,50,1398.0,1398.0,0.0,2.5,False,0
+SIM005767,Delhi-Agra,Web,4,649,12,2596,True,Passenger plan change,240,90,2336.4,2336.4,0.0,5.2,True,2
+SIM005774,Delhi-Chandigarh,Partner,1,449,30,449,True,Passenger plan change,60,90,404.1,404.1,0.0,4.6,False,0
+SIM005801,Delhi-Chandigarh,Partner,3,499,28,1497,True,Passenger plan change,2,0,0.0,0.0,0.0,4.3,False,1
+SIM005808,Delhi-Jaipur,Web,3,499,2,1497,True,Payment failed after booking,30,100,1497.0,1497.0,0.0,4.6,False,1
+SIM005810,Delhi-Jaipur,Partner,3,699,9,2097,True,Passenger plan change,12,50,1048.5,1048.5,0.0,2.3,False,0
+SIM005811,Delhi-Chandigarh,Partner,1,649,28,649,True,Passenger plan change,2,0,0.0,0.0,0.0,6.6,True,1
+SIM005841,Delhi-Agra,Web,4,899,19,3596,True,Passenger plan change,12,50,1798.0,1798.0,0.0,6.1,True,3
+SIM005844,Delhi-Agra,Web,1,649,17,649,True,Operator cancelled trip,120,100,649.0,649.0,0.0,6.2,True,1
+SIM005845,Jaipur-Udaipur,Web,2,649,27,1298,True,Passenger plan change,2,0,0.0,0.0,0.0,4.4,False,0
+SIM005846,Delhi-Jaipur,App,2,499,6,998,True,Passenger plan change,30,75,748.5,748.5,0.0,0.5,False,1
+SIM005852,Delhi-Lucknow,Web,2,699,1,1398,True,Passenger plan change,2,0,0.0,0.0,0.0,2.1,False,0
+SIM005854,Delhi-Agra,App,2,549,7,1098,True,Passenger plan change,30,75,823.5,823.5,0.0,4.6,False,0
+SIM005856,Jaipur-Udaipur,App,3,449,19,1347,True,Operator cancelled trip,240,100,1347.0,1347.0,0.0,4.0,False,1
+SIM005865,Delhi-Chandigarh,Web,1,899,30,899,True,Passenger plan change,60,90,809.1,809.1,0.0,9.0,True,2
+SIM005873,Delhi-Agra,App,3,699,24,2097,True,Operator cancelled trip,60,100,2097.0,2097.0,0.0,11.1,True,3
+SIM005881,Delhi-Jaipur,App,4,499,24,1996,True,Passenger plan change,12,50,998.0,998.0,0.0,7.6,True,1
+SIM005896,Delhi-Agra,Web,2,699,2,1398,True,Operator cancelled trip,12,100,1398.0,1398.0,0.0,4.0,False,0
+SIM005907,Jaipur-Udaipur,Web,1,649,16,649,True,Passenger plan change,12,50,324.5,324.5,0.0,6.9,True,2
+SIM005911,Delhi-Jaipur,Web,3,899,18,2697,True,Passenger plan change,120,90,2427.3,2427.3,0.0,2.8,False,0
+SIM005919,Delhi-Lucknow,App,3,499,10,1497,True,Passenger plan change,6,25,374.25,374.25,0.0,2.5,False,0
+SIM005921,Delhi-Agra,Web,1,649,4,649,True,Passenger plan change,30,75,486.75,486.75,0.0,3.3,False,1
+SIM005923,Delhi-Jaipur,App,2,699,1,1398,True,Operator cancelled trip,120,100,1398.0,1398.0,0.0,3.7,False,1
+SIM005924,Delhi-Lucknow,App,3,549,6,1647,True,Passenger plan change,12,50,823.5,823.5,0.0,0.9,False,0
+SIM005925,Delhi-Lucknow,Web,4,549,8,2196,True,Passenger plan change,2,0,0.0,0.0,0.0,4.0,False,1
+SIM005929,Delhi-Lucknow,Web,1,649,4,649,True,Passenger plan change,6,25,162.25,162.25,0.0,8.9,True,3
+SIM005933,Delhi-Chandigarh,App,2,699,14,1398,True,Passenger plan change,12,50,699.0,699.0,0.0,6.0,True,2
+SIM005936,Delhi-Agra,App,4,499,14,1996,True,Payment failed after booking,6,100,1996.0,1996.0,0.0,0.5,False,0
+SIM005941,Jaipur-Udaipur,App,1,649,13,649,True,Passenger plan change,12,50,324.5,324.5,0.0,4.0,False,0
+SIM005946,Delhi-Jaipur,Partner,4,449,7,1796,True,Passenger plan change,12,50,898.0,898.0,0.0,4.7,False,0
+SIM005948,Delhi-Lucknow,Web,1,899,12,899,True,Operator cancelled trip,6,100,899.0,899.0,0.0,8.2,True,3
+SIM005954,Delhi-Dehradun,Partner,3,699,14,2097,True,Passenger plan change,12,50,1048.5,1048.5,0.0,5.6,True,3
+SIM005963,Delhi-Lucknow,Web,1,699,19,699,True,Passenger plan change,6,25,174.75,174.75,0.0,4.4,False,0
+SIM005968,Delhi-Dehradun,App,4,449,23,1796,True,Passenger plan change,30,75,1347.0,1347.0,0.0,3.3,False,1
+SIM005980,Delhi-Chandigarh,Partner,4,649,17,2596,True,Passenger plan change,60,90,2336.4,2336.4,0.0,3.1,False,0
+SIM005985,Delhi-Lucknow,App,1,499,19,499,True,Passenger plan change,30,75,374.25,374.25,0.0,0.5,False,1
+SIM005986,Delhi-Agra,Web,3,449,2,1347,True,Passenger plan change,12,50,673.5,673.5,0.0,0.8,False,0
+SIM005992,Delhi-Lucknow,App,4,699,16,2796,True,Passenger plan change,60,90,2516.4,2516.4,0.0,5.4,True,3
+SIM005998,Delhi-Dehradun,Web,4,699,26,2796,True,Passenger plan change,12,50,1398.0,1398.0,0.0,2.9,False,1
+SIM006002,Delhi-Jaipur,App,2,649,28,1298,True,Passenger plan change,6,25,324.5,324.5,0.0,2.9,False,0
+SIM006003,Delhi-Agra,Web,1,549,25,549,True,Passenger plan change,60,90,494.1,395.28,-98.82,10.1,True,3
+SIM006004,Delhi-Agra,Web,3,899,3,2697,True,Payment failed after booking,6,100,2697.0,2697.0,0.0,0.5,False,0
+SIM006005,Delhi-Agra,Web,2,649,11,1298,True,Passenger plan change,240,90,1168.2,1168.2,0.0,4.8,False,1
+SIM006012,Delhi-Agra,Partner,3,699,18,2097,True,Passenger plan change,60,90,1887.3,1887.3,0.0,5.9,True,1
+SIM006016,Jaipur-Udaipur,Web,3,499,0,1497,True,Passenger plan change,30,75,1122.75,1122.75,0.0,3.6,False,0
+SIM006021,Delhi-Lucknow,App,4,649,20,2596,True,Schedule change,12,50,1298.0,1298.0,0.0,3.7,False,0
+SIM006030,Delhi-Agra,App,3,699,15,2097,True,Passenger plan change,6,25,524.25,524.25,0.0,1.3,False,0
+SIM006046,Delhi-Lucknow,App,2,499,4,998,True,Passenger plan change,12,50,499.0,499.0,0.0,3.1,False,1
+SIM006051,Delhi-Agra,Web,2,449,18,898,True,Passenger plan change,30,75,673.5,673.5,0.0,4.8,False,0
+SIM006063,Jaipur-Udaipur,App,1,649,25,649,True,Schedule change,12,50,324.5,324.5,0.0,7.6,True,2
+SIM006067,Delhi-Chandigarh,App,3,699,16,2097,True,Passenger plan change,60,90,1887.3,2097.0,209.7,0.5,False,1
+SIM006075,Delhi-Dehradun,App,4,899,25,3596,True,Passenger plan change,2,0,0.0,3596.0,3596.0,4.1,False,0
+SIM006076,Delhi-Chandigarh,App,3,899,26,2697,True,Passenger plan change,30,75,2022.75,2697.0,674.25,4.6,False,0
+SIM006077,Jaipur-Udaipur,Partner,4,899,29,3596,True,Passenger plan change,6,25,899.0,899.0,0.0,3.9,False,1
+SIM006081,Delhi-Lucknow,App,1,699,15,699,True,Operator cancelled trip,30,100,699.0,699.0,0.0,1.7,False,0
+SIM006089,Delhi-Agra,Web,2,449,7,898,True,Schedule change,30,75,673.5,673.5,0.0,3.2,False,1
+SIM006110,Delhi-Lucknow,Web,3,699,19,2097,True,Passenger plan change,120,90,1887.3,1887.3,0.0,5.5,True,3
+SIM006130,Delhi-Jaipur,Web,1,699,6,699,True,Passenger plan change,30,75,524.25,524.25,0.0,3.2,False,0
+SIM006146,Jaipur-Udaipur,App,4,549,24,2196,True,Operator cancelled trip,30,100,2196.0,2196.0,0.0,6.4,True,2
+SIM006160,Delhi-Jaipur,App,1,649,1,649,True,Payment failed after booking,12,100,649.0,649.0,0.0,0.5,False,1
+SIM006182,Delhi-Chandigarh,Web,2,649,8,1298,True,Passenger plan change,12,50,649.0,649.0,0.0,2.9,False,0
+SIM006189,Delhi-Lucknow,App,1,699,23,699,True,Passenger plan change,12,50,349.5,279.6,-69.9,3.5,False,1
+SIM006190,Delhi-Lucknow,Web,1,499,3,499,True,Passenger plan change,60,90,449.1,449.1,0.0,6.0,True,2
+SIM006191,Jaipur-Udaipur,App,2,549,1,1098,True,Passenger plan change,30,75,823.5,823.5,0.0,2.1,False,0
+SIM006197,Delhi-Jaipur,App,2,649,21,1298,True,Passenger plan change,30,75,973.5,973.5,0.0,6.1,True,2
+SIM006209,Delhi-Lucknow,App,1,499,16,499,True,Passenger plan change,2,0,0.0,0.0,0.0,5.0,False,0
+SIM006227,Delhi-Dehradun,App,1,549,10,549,True,Schedule change,30,75,411.75,411.75,0.0,3.2,False,0
+SIM006231,Delhi-Lucknow,Partner,4,549,5,2196,True,Passenger plan change,2,0,0.0,0.0,0.0,5.2,True,1
+SIM006256,Jaipur-Udaipur,App,2,449,5,898,True,Operator cancelled trip,6,100,898.0,898.0,0.0,6.7,True,3
+SIM006257,Delhi-Jaipur,App,3,649,14,1947,True,Payment failed after booking,30,100,1947.0,1947.0,0.0,4.0,False,1
+SIM006260,Delhi-Dehradun,Partner,4,549,14,2196,True,Passenger plan change,30,75,1647.0,1647.0,0.0,6.4,True,2
+SIM006262,Delhi-Agra,App,1,499,5,499,True,Passenger plan change,12,50,249.5,249.5,0.0,3.1,False,0
+SIM006272,Delhi-Dehradun,Partner,1,549,18,549,True,Passenger plan change,6,25,137.25,137.25,0.0,6.0,True,1
+SIM006276,Delhi-Jaipur,Partner,2,699,5,1398,True,Schedule change,6,25,349.5,349.5,0.0,3.8,False,0
+SIM006277,Delhi-Chandigarh,App,1,899,11,899,True,Passenger plan change,12,50,449.5,449.5,0.0,5.7,True,3
+SIM006311,Delhi-Chandigarh,App,2,549,21,1098,True,Passenger plan change,120,90,988.2,988.2,0.0,3.4,False,1
+SIM006323,Delhi-Agra,Web,3,899,4,2697,True,Operator cancelled trip,30,100,2697.0,2697.0,0.0,8.2,True,1
+SIM006326,Delhi-Jaipur,App,1,899,8,899,True,Schedule change,60,90,809.1,809.1,0.0,4.9,False,0
+SIM006334,Delhi-Lucknow,Web,3,549,14,1647,True,Payment failed after booking,6,100,1647.0,1647.0,0.0,8.7,True,3
+SIM006390,Delhi-Lucknow,App,2,549,16,1098,True,Passenger plan change,30,75,823.5,823.5,0.0,4.5,False,1
+SIM006403,Delhi-Chandigarh,Web,1,899,12,899,True,Passenger plan change,60,90,809.1,809.1,0.0,6.4,True,3
+SIM006404,Delhi-Chandigarh,App,4,549,22,2196,True,Passenger plan change,30,75,1647.0,1647.0,0.0,2.9,False,0
+SIM006405,Delhi-Lucknow,App,1,899,5,899,True,Passenger plan change,2,0,0.0,0.0,0.0,8.8,True,2
+SIM006424,Delhi-Agra,Web,1,549,28,549,True,Payment failed after booking,12,100,549.0,549.0,0.0,5.2,True,3
+SIM006435,Delhi-Jaipur,App,1,899,26,899,True,Operator cancelled trip,2,100,899.0,899.0,0.0,6.1,True,2
+SIM006446,Jaipur-Udaipur,App,3,499,2,1497,True,Payment failed after booking,30,100,1497.0,1497.0,0.0,4.7,False,0
+SIM006472,Delhi-Lucknow,App,2,499,14,998,True,Passenger plan change,12,50,499.0,499.0,0.0,2.6,False,0
+SIM006476,Delhi-Lucknow,App,2,449,20,898,True,Passenger plan change,2,0,0.0,0.0,0.0,1.8,False,0
+SIM006477,Delhi-Jaipur,Partner,4,899,1,3596,True,Passenger plan change,12,50,1798.0,1798.0,0.0,5.4,True,2
+SIM006482,Delhi-Jaipur,App,4,649,8,2596,True,Passenger plan change,120,90,2336.4,2336.4,0.0,4.0,False,0
+SIM006485,Delhi-Lucknow,Partner,1,499,5,499,True,Passenger plan change,2,0,0.0,0.0,0.0,3.2,False,1
+SIM006489,Jaipur-Udaipur,App,1,649,25,649,True,Payment failed after booking,120,100,649.0,649.0,0.0,4.9,False,0
+SIM006491,Jaipur-Udaipur,App,1,449,7,449,True,Passenger plan change,60,90,404.1,404.1,0.0,3.1,False,0
+SIM006499,Delhi-Jaipur,App,3,549,20,1647,True,Passenger plan change,60,90,1482.3,1482.3,0.0,2.4,False,0
+SIM006502,Delhi-Agra,Web,4,699,17,2796,True,Operator cancelled trip,60,100,2796.0,2796.0,0.0,4.1,False,0
+SIM006506,Delhi-Dehradun,Web,4,499,16,1996,True,Passenger plan change,60,90,1796.4,1796.4,0.0,2.2,False,0
+SIM006510,Jaipur-Udaipur,App,1,699,22,699,True,Schedule change,6,25,174.75,174.75,0.0,3.5,False,1
+SIM006512,Delhi-Agra,App,3,499,11,1497,True,Payment failed after booking,2,100,1497.0,1497.0,0.0,5.4,True,2
+SIM006562,Jaipur-Udaipur,Web,1,899,28,899,True,Operator cancelled trip,12,100,899.0,899.0,0.0,9.4,True,1
+SIM006573,Delhi-Lucknow,Partner,1,899,12,899,True,Payment failed after booking,120,100,899.0,899.0,0.0,0.8,False,0
+SIM006574,Delhi-Jaipur,Partner,4,699,0,2796,True,Operator cancelled trip,2,100,2796.0,2796.0,0.0,10.5,True,3
+SIM006575,Jaipur-Udaipur,App,1,699,3,699,True,Operator cancelled trip,12,100,699.0,699.0,0.0,8.9,True,1
+SIM006581,Delhi-Chandigarh,App,1,699,27,699,True,Passenger plan change,12,50,349.5,349.5,0.0,2.2,False,0
+SIM006583,Delhi-Lucknow,Web,2,649,12,1298,True,Passenger plan change,6,25,324.5,324.5,0.0,2.0,False,0
+SIM006587,Delhi-Lucknow,App,3,499,16,1497,True,Passenger plan change,30,75,1122.75,1122.75,0.0,3.7,False,0
+SIM006597,Jaipur-Udaipur,Partner,2,649,24,1298,True,Payment failed after booking,30,100,1298.0,1298.0,0.0,7.0,True,1
+SIM006598,Delhi-Chandigarh,App,1,699,16,699,True,Payment failed after booking,30,100,699.0,699.0,0.0,4.7,False,0
+SIM006621,Delhi-Lucknow,Partner,2,499,27,998,True,Passenger plan change,240,90,898.2,898.2,0.0,5.0,False,0
+SIM006623,Delhi-Dehradun,App,3,649,16,1947,True,Schedule change,120,90,1752.3,1752.3,0.0,5.3,True,1
+SIM006627,Jaipur-Udaipur,Partner,4,499,20,1996,True,Passenger plan change,60,90,1796.4,1796.4,0.0,5.5,True,3
+SIM006631,Delhi-Agra,App,1,699,0,699,True,Schedule change,12,50,349.5,349.5,0.0,5.3,True,2
+SIM006634,Delhi-Dehradun,Web,2,899,6,1798,True,Schedule change,30,75,1348.5,1348.5,0.0,5.3,True,1
+SIM006637,Jaipur-Udaipur,App,3,549,2,1647,True,Passenger plan change,30,75,1235.25,1235.25,0.0,7.0,True,1
+SIM006646,Delhi-Dehradun,App,1,649,8,649,True,Passenger plan change,6,25,162.25,162.25,0.0,5.1,True,2
+SIM006680,Jaipur-Udaipur,Partner,4,449,2,1796,True,Operator cancelled trip,60,100,1796.0,1436.8,-359.2,6.0,True,2
+SIM006682,Delhi-Agra,Partner,4,449,20,1796,True,Payment failed after booking,120,100,1796.0,1436.8,-359.2,9.9,True,2
+SIM006688,Delhi-Jaipur,App,2,699,17,1398,True,Operator cancelled trip,30,100,1398.0,1398.0,0.0,6.0,True,2
+SIM006705,Delhi-Chandigarh,App,4,649,1,2596,True,Passenger plan change,60,90,2336.4,2336.4,0.0,6.1,True,3
+SIM006711,Delhi-Jaipur,App,2,649,4,1298,True,Operator cancelled trip,12,100,1298.0,1038.4,-259.6,2.4,False,0
+SIM006713,Delhi-Chandigarh,App,2,549,19,1098,True,Passenger plan change,30,75,823.5,823.5,0.0,0.5,False,0
+SIM006748,Jaipur-Udaipur,App,3,549,5,1647,True,Passenger plan change,30,75,1235.25,1235.25,0.0,3.0,False,1
+SIM006755,Jaipur-Udaipur,Web,3,899,11,2697,True,Passenger plan change,30,75,2022.75,2022.75,0.0,4.7,False,0
+SIM006759,Delhi-Chandigarh,App,3,699,1,2097,True,Operator cancelled trip,6,100,2097.0,2097.0,0.0,10.2,True,2
+SIM006765,Delhi-Lucknow,App,4,649,29,2596,True,Passenger plan change,6,25,649.0,649.0,0.0,7.8,True,2
+SIM006769,Jaipur-Udaipur,Web,2,499,14,998,True,Passenger plan change,60,90,898.2,898.2,0.0,4.3,False,0
+SIM006782,Delhi-Jaipur,App,3,899,27,2697,True,Payment failed after booking,120,100,2697.0,2697.0,0.0,8.1,True,1
+SIM006785,Jaipur-Udaipur,App,2,899,3,1798,True,Schedule change,6,25,449.5,449.5,0.0,5.2,True,3
+SIM006791,Jaipur-Udaipur,App,2,649,20,1298,True,Schedule change,60,90,1168.2,1168.2,0.0,1.2,False,0
+SIM006803,Delhi-Chandigarh,App,2,499,7,998,True,Payment failed after booking,30,100,998.0,998.0,0.0,5.2,True,3
+SIM006806,Delhi-Chandigarh,App,3,649,14,1947,True,Passenger plan change,60,90,1752.3,1752.3,0.0,2.3,False,0
+SIM006807,Delhi-Dehradun,Web,2,449,12,898,True,Passenger plan change,60,90,808.2,808.2,0.0,6.2,True,2
+SIM006823,Delhi-Lucknow,Web,3,549,18,1647,True,Passenger plan change,6,25,411.75,411.75,0.0,3.1,False,0
+SIM006824,Delhi-Jaipur,Web,2,899,16,1798,True,Passenger plan change,2,0,0.0,1798.0,1798.0,7.2,True,3
+SIM006835,Delhi-Agra,App,3,649,7,1947,True,Passenger plan change,6,25,486.75,389.4,-97.35,0.5,False,0
+SIM006848,Delhi-Chandigarh,App,3,699,18,2097,True,Operator cancelled trip,12,100,2097.0,2097.0,0.0,0.9,False,1
+SIM006850,Delhi-Jaipur,App,4,449,17,1796,True,Passenger plan change,120,90,1616.4,1616.4,0.0,3.5,False,0
+SIM006860,Delhi-Chandigarh,App,4,649,17,2596,True,Operator cancelled trip,2,100,2596.0,2596.0,0.0,0.5,False,0
+SIM006868,Delhi-Dehradun,App,4,499,11,1996,True,Passenger plan change,60,90,1796.4,1796.4,0.0,4.4,False,1
+SIM006869,Delhi-Dehradun,App,4,449,1,1796,True,Operator cancelled trip,240,100,1796.0,1796.0,0.0,8.0,True,2
+SIM006870,Delhi-Agra,App,4,449,11,1796,True,Passenger plan change,12,50,898.0,898.0,0.0,1.6,False,0
+SIM006889,Delhi-Jaipur,App,1,449,21,449,True,Payment failed after booking,6,100,449.0,449.0,0.0,1.2,False,0
+SIM006891,Jaipur-Udaipur,Web,4,699,27,2796,True,Passenger plan change,120,90,2516.4,2516.4,0.0,3.0,False,1
+SIM006902,Delhi-Agra,App,1,549,2,549,True,Payment failed after booking,6,100,549.0,549.0,0.0,2.0,False,0
+SIM006907,Delhi-Lucknow,Partner,4,549,5,2196,True,Passenger plan change,60,90,1976.4,1976.4,0.0,8.2,True,2
+SIM006937,Delhi-Dehradun,App,2,899,19,1798,True,Passenger plan change,30,75,1348.5,1348.5,0.0,3.0,False,0
+SIM006954,Delhi-Agra,App,2,499,16,998,True,Passenger plan change,120,90,898.2,898.2,0.0,3.9,False,1
+SIM006960,Delhi-Agra,Partner,1,449,0,449,True,Passenger plan change,6,25,112.25,112.25,0.0,1.6,False,0
+SIM006967,Delhi-Chandigarh,Partner,3,499,0,1497,True,Payment failed after booking,30,100,1497.0,1497.0,0.0,4.7,False,0
+SIM006971,Delhi-Jaipur,Web,1,499,5,499,True,Passenger plan change,12,50,249.5,249.5,0.0,2.0,False,1
+SIM006987,Delhi-Lucknow,App,4,699,0,2796,True,Passenger plan change,12,50,1398.0,1398.0,0.0,6.1,True,3
+SIM006988,Delhi-Chandigarh,Partner,4,449,11,1796,True,Passenger plan change,30,75,1347.0,1347.0,0.0,6.2,True,1
+SIM006998,Delhi-Dehradun,App,2,449,13,898,True,Passenger plan change,12,50,449.0,449.0,0.0,8.2,True,1
+SIM007004,Delhi-Dehradun,Partner,1,449,25,449,True,Passenger plan change,12,50,224.5,224.5,0.0,4.5,False,0
+SIM007007,Delhi-Agra,Web,4,649,15,2596,True,Schedule change,240,90,2336.4,2336.4,0.0,6.8,True,1
+SIM007012,Delhi-Lucknow,App,4,899,9,3596,True,Schedule change,12,50,1798.0,1798.0,0.0,3.2,False,0
+SIM007016,Delhi-Agra,App,4,649,3,2596,True,Passenger plan change,30,75,1947.0,2596.0,649.0,2.5,False,1
+SIM007027,Delhi-Agra,Web,4,449,5,1796,True,Passenger plan change,60,90,1616.4,1616.4,0.0,3.3,False,0
+SIM007035,Delhi-Jaipur,App,3,449,21,1347,True,Passenger plan change,60,90,1212.3,1212.3,0.0,5.0,False,0
+SIM007037,Delhi-Dehradun,Web,2,499,0,998,True,Passenger plan change,240,90,898.2,898.2,0.0,4.2,False,0
+SIM007038,Delhi-Lucknow,App,2,499,21,998,True,Operator cancelled trip,60,100,998.0,998.0,0.0,11.0,True,1
+SIM007045,Delhi-Jaipur,App,1,899,15,899,True,Passenger plan change,240,90,809.1,809.1,0.0,6.2,True,2
+SIM007046,Jaipur-Udaipur,Web,3,449,16,1347,True,Schedule change,30,75,1010.25,1010.25,0.0,4.3,False,0
+SIM007048,Delhi-Lucknow,App,1,649,17,649,True,Passenger plan change,6,25,162.25,162.25,0.0,4.2,False,0
+SIM007053,Jaipur-Udaipur,App,1,499,28,499,True,Schedule change,60,90,449.1,449.1,0.0,5.7,True,1
+SIM007073,Delhi-Agra,App,1,649,0,649,True,Passenger plan change,6,25,162.25,162.25,0.0,2.4,False,0
+SIM007075,Delhi-Chandigarh,Web,2,899,24,1798,True,Passenger plan change,12,50,899.0,899.0,0.0,2.9,False,0
+SIM007084,Delhi-Dehradun,App,1,449,21,449,True,Payment failed after booking,6,100,449.0,449.0,0.0,4.1,False,1
+SIM007085,Delhi-Lucknow,App,2,499,24,998,True,Passenger plan change,60,90,898.2,898.2,0.0,5.4,True,3
+SIM007088,Delhi-Chandigarh,App,1,549,26,549,True,Passenger plan change,120,90,494.1,494.1,0.0,2.3,False,0
+SIM007092,Delhi-Agra,Partner,2,699,3,1398,True,Passenger plan change,2,0,0.0,0.0,0.0,6.3,True,1
+SIM007095,Delhi-Agra,App,4,699,6,2796,True,Schedule change,120,90,2516.4,2516.4,0.0,5.2,True,2
+SIM007099,Delhi-Dehradun,Partner,3,499,14,1497,True,Schedule change,60,90,1347.3,1347.3,0.0,8.3,True,2
+SIM007110,Delhi-Dehradun,App,2,699,29,1398,True,Passenger plan change,12,50,699.0,699.0,0.0,4.6,False,0
+SIM007115,Jaipur-Udaipur,Web,1,449,7,449,True,Passenger plan change,30,75,336.75,336.75,0.0,5.0,False,1
+SIM007117,Delhi-Jaipur,Web,4,549,2,2196,True,Passenger plan change,2,0,0.0,0.0,0.0,4.9,False,0
+SIM007126,Jaipur-Udaipur,Web,2,699,12,1398,True,Payment failed after booking,60,100,1398.0,1398.0,0.0,6.4,True,2
+SIM007136,Delhi-Jaipur,Web,4,699,24,2796,True,Passenger plan change,60,90,2516.4,2516.4,0.0,2.8,False,0
+SIM007167,Jaipur-Udaipur,Web,2,449,21,898,True,Passenger plan change,6,25,224.5,224.5,0.0,0.8,False,0
+SIM007169,Delhi-Chandigarh,Partner,1,499,21,499,True,Schedule change,60,90,449.1,449.1,0.0,4.4,False,1
+SIM007176,Delhi-Chandigarh,App,4,549,23,2196,True,Passenger plan change,6,25,549.0,549.0,0.0,4.8,False,1
+SIM007189,Delhi-Lucknow,App,1,499,11,499,True,Passenger plan change,12,50,249.5,249.5,0.0,5.4,True,2
+SIM007193,Delhi-Dehradun,App,1,499,29,499,True,Schedule change,30,75,374.25,374.25,0.0,1.1,False,0
+SIM007196,Delhi-Agra,App,2,899,14,1798,True,Payment failed after booking,60,100,1798.0,1798.0,0.0,6.0,True,3
+SIM007197,Jaipur-Udaipur,App,2,699,30,1398,True,Schedule change,60,90,1258.2,1258.2,0.0,7.1,True,3
+SIM007198,Delhi-Dehradun,App,2,649,10,1298,True,Passenger plan change,12,50,649.0,649.0,0.0,1.3,False,0
+SIM007201,Jaipur-Udaipur,App,3,699,21,2097,True,Operator cancelled trip,30,100,2097.0,2097.0,0.0,5.6,True,2
+SIM007206,Delhi-Jaipur,Web,4,449,18,1796,True,Schedule change,2,0,0.0,0.0,0.0,1.1,False,0
+SIM007210,Delhi-Chandigarh,App,1,699,19,699,True,Passenger plan change,240,90,629.1,629.1,0.0,2.8,False,0
+SIM007215,Delhi-Lucknow,App,3,449,1,1347,True,Passenger plan change,120,90,1212.3,1212.3,0.0,2.3,False,0
+SIM007218,Jaipur-Udaipur,App,3,499,28,1497,True,Operator cancelled trip,60,100,1497.0,1497.0,0.0,7.8,True,1
+SIM007220,Delhi-Jaipur,App,3,549,16,1647,True,Schedule change,120,90,1482.3,1185.84,-296.46,3.8,False,0
+SIM007224,Delhi-Jaipur,Web,1,549,14,549,True,Payment failed after booking,240,100,549.0,549.0,0.0,8.0,True,3
+SIM007225,Delhi-Jaipur,App,3,549,2,1647,True,Passenger plan change,12,50,823.5,1647.0,823.5,5.9,True,2
+SIM007237,Jaipur-Udaipur,Web,1,449,1,449,True,Passenger plan change,30,75,336.75,336.75,0.0,4.0,False,0
+SIM007246,Delhi-Jaipur,App,4,449,15,1796,True,Passenger plan change,2,0,0.0,0.0,0.0,2.1,False,0
+SIM007252,Delhi-Lucknow,Web,1,699,1,699,True,Operator cancelled trip,60,100,699.0,699.0,0.0,8.8,True,2
+SIM007260,Delhi-Jaipur,App,4,899,5,3596,True,Operator cancelled trip,60,100,3596.0,3596.0,0.0,4.3,False,0
+SIM007261,Delhi-Jaipur,App,1,699,7,699,True,Passenger plan change,60,90,629.1,699.0,69.9,5.0,False,0
+SIM007264,Delhi-Dehradun,App,3,699,13,2097,True,Passenger plan change,12,50,1048.5,1048.5,0.0,5.6,True,2
+SIM007275,Delhi-Jaipur,App,2,499,4,998,True,Passenger plan change,12,50,499.0,499.0,0.0,1.2,False,1
+SIM007289,Delhi-Jaipur,Web,1,699,8,699,True,Passenger plan change,6,25,174.75,174.75,0.0,4.6,False,0
+SIM007291,Delhi-Lucknow,App,2,549,21,1098,True,Passenger plan change,12,50,549.0,439.2,-109.8,3.2,False,0
+SIM007297,Delhi-Dehradun,App,4,449,7,1796,True,Passenger plan change,2,0,0.0,0.0,0.0,3.8,False,0
+SIM007298,Delhi-Agra,Web,4,649,16,2596,True,Passenger plan change,6,25,649.0,649.0,0.0,5.3,True,2
+SIM007301,Jaipur-Udaipur,App,4,549,12,2196,True,Schedule change,120,90,1976.4,1976.4,0.0,7.6,True,1
+SIM007322,Delhi-Lucknow,Partner,2,549,13,1098,True,Passenger plan change,120,90,988.2,1098.0,109.8,3.8,False,0
+SIM007351,Delhi-Jaipur,App,1,499,30,499,True,Schedule change,6,25,124.75,124.75,0.0,1.4,False,1
+SIM007365,Delhi-Dehradun,Web,3,699,3,2097,True,Passenger plan change,240,90,1887.3,1887.3,0.0,3.5,False,0
+SIM007367,Delhi-Lucknow,App,2,699,0,1398,True,Passenger plan change,30,75,1048.5,1048.5,0.0,4.6,False,1
+SIM007368,Delhi-Dehradun,App,3,549,8,1647,True,Passenger plan change,120,90,1482.3,1482.3,0.0,5.4,True,3
+SIM007373,Delhi-Agra,App,3,899,7,2697,True,Operator cancelled trip,12,100,2697.0,2697.0,0.0,7.7,True,2
+SIM007377,Jaipur-Udaipur,Web,4,699,10,2796,True,Passenger plan change,2,0,0.0,0.0,0.0,2.5,False,0
+SIM007389,Delhi-Lucknow,App,1,699,13,699,True,Passenger plan change,2,0,0.0,0.0,0.0,3.6,False,1
+SIM007392,Delhi-Dehradun,Web,3,499,19,1497,True,Passenger plan change,60,90,1347.3,1347.3,0.0,0.6,False,0
+SIM007394,Delhi-Agra,Web,4,499,20,1996,True,Passenger plan change,12,50,998.0,998.0,0.0,7.0,True,2
+SIM007395,Delhi-Agra,Web,1,899,24,899,True,Passenger plan change,12,50,449.5,449.5,0.0,5.5,True,2
+SIM007402,Delhi-Dehradun,App,3,899,21,2697,True,Passenger plan change,60,90,2427.3,2427.3,0.0,2.7,False,1
+SIM007405,Jaipur-Udaipur,Partner,1,899,20,899,True,Operator cancelled trip,12,100,899.0,899.0,0.0,12.1,True,2
+SIM007406,Jaipur-Udaipur,App,3,499,23,1497,True,Passenger plan change,12,50,748.5,748.5,0.0,3.0,False,0
+SIM007424,Delhi-Dehradun,Web,4,499,1,1996,True,Passenger plan change,12,50,998.0,998.0,0.0,4.8,False,1
+SIM007428,Delhi-Lucknow,Web,3,699,1,2097,True,Passenger plan change,12,50,1048.5,1048.5,0.0,3.2,False,1
+SIM007432,Delhi-Jaipur,App,2,549,28,1098,True,Passenger plan change,30,75,823.5,823.5,0.0,1.2,False,0
+SIM007438,Delhi-Lucknow,Web,1,449,4,449,True,Schedule change,2,0,0.0,0.0,0.0,9.5,True,3
+SIM007441,Delhi-Agra,Partner,2,499,5,998,True,Passenger plan change,60,90,898.2,898.2,0.0,5.7,True,1
+SIM007443,Delhi-Jaipur,Web,1,699,9,699,True,Passenger plan change,240,90,629.1,629.1,0.0,4.6,False,0
+SIM007456,Delhi-Jaipur,App,3,899,18,2697,True,Passenger plan change,30,75,2022.75,2022.75,0.0,1.3,False,0
+SIM007473,Delhi-Dehradun,App,1,499,22,499,True,Schedule change,120,90,449.1,449.1,0.0,1.7,False,1
+SIM007479,Delhi-Jaipur,Web,1,499,29,499,True,Passenger plan change,6,25,124.75,124.75,0.0,8.7,True,2
+SIM007487,Jaipur-Udaipur,App,1,549,10,549,True,Passenger plan change,30,75,411.75,411.75,0.0,6.1,True,3
+SIM007498,Jaipur-Udaipur,Web,4,699,17,2796,True,Passenger plan change,30,75,2097.0,2097.0,0.0,4.0,False,0
+SIM007525,Delhi-Agra,Web,2,549,21,1098,True,Payment failed after booking,120,100,1098.0,1098.0,0.0,6.8,True,1
+SIM007536,Delhi-Jaipur,Web,4,449,4,1796,True,Passenger plan change,60,90,1616.4,1616.4,0.0,0.5,False,0
+SIM007538,Jaipur-Udaipur,Web,1,899,5,899,True,Passenger plan change,240,90,809.1,809.1,0.0,7.0,True,1
+SIM007540,Delhi-Dehradun,App,1,899,25,899,True,Passenger plan change,60,90,809.1,809.1,0.0,1.3,False,0
+SIM007548,Delhi-Lucknow,App,3,449,23,1347,True,Passenger plan change,30,75,1010.25,1010.25,0.0,1.6,False,0
+SIM007550,Delhi-Agra,App,4,499,8,1996,True,Passenger plan change,12,50,998.0,998.0,0.0,5.2,True,2
+SIM007558,Delhi-Agra,Web,3,449,2,1347,True,Operator cancelled trip,120,100,1347.0,1347.0,0.0,9.1,True,1
+SIM007563,Jaipur-Udaipur,App,1,549,6,549,True,Passenger plan change,12,50,274.5,274.5,0.0,1.1,False,0
+SIM007565,Delhi-Dehradun,Web,1,699,24,699,True,Passenger plan change,60,90,629.1,629.1,0.0,7.7,True,3
+SIM007568,Jaipur-Udaipur,Web,3,649,9,1947,True,Passenger plan change,240,90,1752.3,1752.3,0.0,5.9,True,1
+SIM007571,Delhi-Agra,Web,2,449,7,898,True,Passenger plan change,30,75,673.5,673.5,0.0,5.1,True,2
+SIM007583,Delhi-Agra,App,2,549,13,1098,True,Schedule change,30,75,823.5,823.5,0.0,2.5,False,0
+SIM007585,Jaipur-Udaipur,Partner,3,899,3,2697,True,Schedule change,60,90,2427.3,2427.3,0.0,3.0,False,0
+SIM007589,Delhi-Dehradun,App,4,649,10,2596,True,Operator cancelled trip,240,100,2596.0,2596.0,0.0,8.0,True,2
+SIM007595,Delhi-Agra,Web,1,549,1,549,True,Operator cancelled trip,30,100,549.0,549.0,0.0,7.0,True,3
+SIM007599,Delhi-Jaipur,App,2,649,26,1298,True,Passenger plan change,120,90,1168.2,1168.2,0.0,6.8,True,3
+SIM007601,Delhi-Lucknow,Partner,4,499,4,1996,True,Schedule change,6,25,499.0,499.0,0.0,7.1,True,2
+SIM007605,Jaipur-Udaipur,App,1,649,26,649,True,Passenger plan change,120,90,584.1,584.1,0.0,8.0,True,2
+SIM007624,Delhi-Agra,Web,2,699,5,1398,True,Passenger plan change,60,90,1258.2,1258.2,0.0,1.8,False,0
+SIM007631,Delhi-Dehradun,App,4,699,10,2796,True,Schedule change,30,75,2097.0,2097.0,0.0,8.7,True,3
+SIM007633,Delhi-Jaipur,Web,2,449,28,898,True,Schedule change,60,90,808.2,808.2,0.0,3.2,False,1
+SIM007636,Delhi-Dehradun,Web,4,649,1,2596,True,Operator cancelled trip,12,100,2596.0,2596.0,0.0,8.3,True,1
+SIM007637,Delhi-Jaipur,Web,3,549,4,1647,True,Passenger plan change,30,75,1235.25,1235.25,0.0,5.2,True,3
+SIM007642,Jaipur-Udaipur,App,2,899,0,1798,True,Operator cancelled trip,30,100,1798.0,1798.0,0.0,12.9,True,3
+SIM007643,Delhi-Chandigarh,App,4,899,9,3596,True,Schedule change,60,90,3236.4,3236.4,0.0,3.4,False,0
+SIM007644,Delhi-Jaipur,App,4,899,4,3596,True,Passenger plan change,2,0,0.0,0.0,0.0,1.9,False,1
+SIM007660,Jaipur-Udaipur,App,4,699,2,2796,True,Passenger plan change,12,50,1398.0,1398.0,0.0,6.4,True,3
+SIM007669,Delhi-Lucknow,Web,4,649,2,2596,True,Operator cancelled trip,60,100,2596.0,2596.0,0.0,7.1,True,3
+SIM007681,Delhi-Dehradun,Web,1,499,11,499,True,Passenger plan change,240,90,449.1,449.1,0.0,3.7,False,1
+SIM007682,Delhi-Dehradun,App,3,699,4,2097,True,Passenger plan change,12,50,1048.5,1048.5,0.0,0.5,False,0
+SIM007687,Delhi-Jaipur,App,2,649,21,1298,True,Passenger plan change,60,90,1168.2,1168.2,0.0,0.5,False,1
+SIM007692,Delhi-Chandigarh,Web,2,899,19,1798,True,Passenger plan change,30,75,1348.5,1348.5,0.0,4.7,False,1
+SIM007705,Delhi-Agra,App,3,649,7,1947,True,Schedule change,240,90,1752.3,1752.3,0.0,2.5,False,0
+SIM007724,Delhi-Lucknow,Web,4,499,30,1996,True,Passenger plan change,30,75,1497.0,1497.0,0.0,5.2,True,1
+SIM007737,Delhi-Lucknow,App,1,449,4,449,True,Passenger plan change,12,50,224.5,224.5,0.0,1.9,False,0
+SIM007738,Jaipur-Udaipur,App,2,449,21,898,True,Operator cancelled trip,6,100,898.0,898.0,0.0,7.0,True,3
+SIM007745,Delhi-Agra,App,1,499,18,499,True,Passenger plan change,30,75,374.25,374.25,0.0,1.5,False,0
+SIM007748,Delhi-Agra,Partner,4,449,2,1796,True,Operator cancelled trip,12,100,1796.0,1796.0,0.0,7.1,True,3
+SIM007750,Delhi-Jaipur,App,1,899,17,899,True,Schedule change,12,50,449.5,449.5,0.0,4.4,False,0
+SIM007757,Delhi-Lucknow,Web,1,699,5,699,True,Schedule change,30,75,524.25,524.25,0.0,2.5,False,0
+SIM007768,Delhi-Jaipur,App,1,549,5,549,True,Schedule change,60,90,494.1,494.1,0.0,5.1,True,3
+SIM007787,Delhi-Agra,App,3,449,5,1347,True,Passenger plan change,30,75,1010.25,1010.25,0.0,6.0,True,3
+SIM007798,Delhi-Jaipur,App,1,699,1,699,True,Schedule change,60,90,629.1,629.1,0.0,3.7,False,0
+SIM007800,Delhi-Jaipur,Partner,1,699,8,699,True,Passenger plan change,30,75,524.25,524.25,0.0,3.0,False,1
+SIM007802,Delhi-Dehradun,App,2,649,14,1298,True,Passenger plan change,2,0,0.0,0.0,0.0,0.8,False,0
+SIM007804,Delhi-Chandigarh,Web,2,449,1,898,True,Passenger plan change,6,25,224.5,224.5,0.0,1.2,False,0
+SIM007805,Delhi-Lucknow,Partner,2,499,22,998,True,Passenger plan change,6,25,249.5,249.5,0.0,7.9,True,1
+SIM007808,Delhi-Agra,App,1,549,0,549,True,Passenger plan change,12,50,274.5,274.5,0.0,4.6,False,0
+SIM007825,Delhi-Chandigarh,App,4,649,7,2596,True,Passenger plan change,60,90,2336.4,2336.4,0.0,4.1,False,0
+SIM007829,Delhi-Agra,App,1,899,1,899,True,Passenger plan change,6,25,224.75,224.75,0.0,1.5,False,1
+SIM007850,Delhi-Dehradun,Web,3,549,6,1647,True,Payment failed after booking,240,100,1647.0,1647.0,0.0,8.9,True,3
+SIM007851,Delhi-Chandigarh,Web,3,549,6,1647,True,Passenger plan change,120,90,1482.3,1482.3,0.0,4.0,False,0
+SIM007870,Delhi-Agra,App,3,449,29,1347,True,Passenger plan change,60,90,1212.3,1212.3,0.0,1.6,False,0
+SIM007875,Delhi-Lucknow,App,1,499,18,499,True,Schedule change,60,90,449.1,449.1,0.0,6.7,True,3
+SIM007880,Delhi-Agra,Web,1,699,4,699,True,Schedule change,12,50,349.5,349.5,0.0,6.4,True,2
+SIM007888,Jaipur-Udaipur,App,1,649,19,649,True,Passenger plan change,12,50,324.5,324.5,0.0,2.6,False,1
+SIM007892,Delhi-Lucknow,Partner,1,649,10,649,True,Passenger plan change,60,90,584.1,584.1,0.0,7.9,True,1
+SIM007904,Delhi-Agra,Partner,2,699,28,1398,True,Passenger plan change,60,90,1258.2,1258.2,0.0,7.5,True,3
+SIM007908,Delhi-Chandigarh,App,1,499,15,499,True,Schedule change,60,90,449.1,449.1,0.0,0.9,False,0
+SIM007912,Delhi-Jaipur,Web,4,649,6,2596,True,Operator cancelled trip,240,100,2596.0,2596.0,0.0,4.9,False,0
+SIM007914,Jaipur-Udaipur,App,3,499,24,1497,True,Operator cancelled trip,12,100,1497.0,1497.0,0.0,4.0,False,0
+SIM007936,Delhi-Chandigarh,App,2,649,11,1298,True,Passenger plan change,120,90,1168.2,1168.2,0.0,5.5,True,1
+SIM007940,Delhi-Lucknow,Web,3,699,12,2097,True,Passenger plan change,60,90,1887.3,1887.3,0.0,3.9,False,1
+SIM007943,Delhi-Jaipur,Partner,3,699,7,2097,True,Passenger plan change,2,0,0.0,0.0,0.0,2.4,False,0
+SIM007944,Delhi-Jaipur,App,2,549,4,1098,True,Passenger plan change,2,0,0.0,0.0,0.0,6.4,True,1
+SIM007946,Delhi-Chandigarh,Web,2,649,28,1298,True,Payment failed after booking,12,100,1298.0,1298.0,0.0,2.0,False,0
+SIM007955,Delhi-Lucknow,App,4,699,14,2796,True,Passenger plan change,2,0,0.0,0.0,0.0,1.6,False,0
+SIM007961,Delhi-Jaipur,Web,1,899,29,899,True,Passenger plan change,60,90,809.1,809.1,0.0,6.1,True,1
+SIM007973,Delhi-Dehradun,App,1,899,19,899,True,Passenger plan change,60,90,809.1,809.1,0.0,3.3,False,1
+SIM007978,Delhi-Dehradun,Web,4,549,21,2196,True,Passenger plan change,60,90,1976.4,1976.4,0.0,5.9,True,3
+SIM007983,Jaipur-Udaipur,App,2,899,26,1798,True,Passenger plan change,12,50,899.0,899.0,0.0,5.4,True,3
+SIM007988,Delhi-Chandigarh,App,4,549,22,2196,True,Passenger plan change,240,90,1976.4,1976.4,0.0,3.1,False,0
+SIM008014,Delhi-Lucknow,App,2,649,8,1298,True,Passenger plan change,2,0,0.0,0.0,0.0,0.5,False,0
+SIM008025,Delhi-Jaipur,Web,2,499,7,998,True,Operator cancelled trip,30,100,998.0,998.0,0.0,6.9,True,3
+SIM008029,Delhi-Dehradun,App,1,549,2,549,True,Passenger plan change,12,50,274.5,274.5,0.0,7.0,True,2
+SIM008034,Delhi-Lucknow,App,1,449,9,449,True,Schedule change,60,90,404.1,404.1,0.0,0.5,False,0
+SIM008039,Delhi-Agra,Partner,3,649,26,1947,True,Schedule change,12,50,973.5,973.5,0.0,1.9,False,0
+SIM008050,Jaipur-Udaipur,Partner,1,649,29,649,True,Passenger plan change,12,50,324.5,324.5,0.0,5.8,True,1
+SIM008058,Jaipur-Udaipur,App,2,899,10,1798,True,Passenger plan change,12,50,899.0,899.0,0.0,10.3,True,1
+SIM008089,Delhi-Dehradun,Web,2,549,17,1098,True,Passenger plan change,60,90,988.2,988.2,0.0,3.0,False,0
+SIM008090,Delhi-Chandigarh,Web,1,449,9,449,True,Operator cancelled trip,120,100,449.0,449.0,0.0,7.2,True,1
+SIM008112,Delhi-Lucknow,Partner,4,649,3,2596,True,Operator cancelled trip,2,100,2596.0,2596.0,0.0,7.7,True,3
+SIM008117,Delhi-Lucknow,Web,1,549,4,549,True,Passenger plan change,30,75,411.75,411.75,0.0,8.9,True,1
+SIM008118,Jaipur-Udaipur,App,2,899,2,1798,True,Payment failed after booking,12,100,1798.0,1798.0,0.0,0.6,False,0
+SIM008130,Jaipur-Udaipur,Web,2,549,10,1098,True,Passenger plan change,6,25,274.5,274.5,0.0,5.8,True,3
+SIM008150,Delhi-Chandigarh,App,3,499,9,1497,True,Passenger plan change,30,75,1122.75,1122.75,0.0,6.2,True,2
+SIM008163,Jaipur-Udaipur,App,2,449,12,898,True,Operator cancelled trip,120,100,898.0,898.0,0.0,5.6,True,3
+SIM008170,Delhi-Agra,Web,1,499,5,499,True,Passenger plan change,30,75,374.25,374.25,0.0,5.6,True,2
+SIM008173,Delhi-Dehradun,Web,4,449,29,1796,True,Passenger plan change,240,90,1616.4,1616.4,0.0,3.3,False,0
+SIM008184,Delhi-Lucknow,Web,1,549,14,549,True,Schedule change,6,25,137.25,137.25,0.0,0.5,False,0
+SIM008193,Jaipur-Udaipur,App,1,499,11,499,True,Payment failed after booking,12,100,499.0,499.0,0.0,6.2,True,2
+SIM008198,Delhi-Chandigarh,Web,2,499,1,998,True,Passenger plan change,240,90,898.2,998.0,99.8,3.0,False,0
+SIM008213,Delhi-Chandigarh,Web,4,649,9,2596,True,Passenger plan change,120,90,2336.4,2336.4,0.0,4.3,False,0
+SIM008220,Jaipur-Udaipur,App,3,499,4,1497,True,Operator cancelled trip,12,100,1497.0,1497.0,0.0,4.9,False,1
+SIM008240,Delhi-Lucknow,Web,2,449,13,898,True,Schedule change,60,90,808.2,808.2,0.0,0.5,False,0
+SIM008249,Delhi-Chandigarh,App,3,449,17,1347,True,Passenger plan change,60,90,1212.3,1212.3,0.0,9.3,True,2
+SIM008250,Delhi-Jaipur,App,2,549,10,1098,True,Passenger plan change,12,50,549.0,549.0,0.0,4.8,False,0
+SIM008255,Jaipur-Udaipur,Partner,3,449,20,1347,True,Passenger plan change,120,90,1212.3,969.84,-242.46,5.2,True,2

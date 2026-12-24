@@ -1,0 +1,5 @@
+reason,cancellations,gross,refunded,median_refund_days,sla_breach_pct,tickets
+Operator cancelled trip,663,1051668,1045588.8,6.7,74.7,1070
+Passenger plan change,2705,4180697,2558684.35,4.2,35.9,2374
+Payment failed after booking,411,647813,645676.4,4.4,37.2,355
+Schedule change,675,1058411,683663.92,4.3,37.5,602

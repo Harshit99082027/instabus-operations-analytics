@@ -1,0 +1,20 @@
+{
+  "simulated": true,
+  "bookings": 38000,
+  "cancellations": 4454,
+  "cancel_rate_pct": 11.7,
+  "gross_cancelled_inr": 6938589,
+  "refunded_inr": 4933613,
+  "refund_share_of_gross_pct": 71.1,
+  "operator_cancels": 663,
+  "operator_cancel_share_pct": 14.9,
+  "operator_median_refund_days": 6.7,
+  "overall_median_refund_days": 4.6,
+  "sla_breaches": 1871,
+  "sla_breach_pct": 42.0,
+  "support_tickets": 4401,
+  "over_refund_inr": 60999,
+  "under_refund_inr": 23009,
+  "late_cancels_under_12h": 1048,
+  "tickets_avoided_auto_refund": 642
+}

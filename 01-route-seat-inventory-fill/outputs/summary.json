@@ -1,0 +1,22 @@
+{
+  "simulated": true,
+  "departures": 3094,
+  "routes": 10,
+  "days": 90,
+  "capacity": 131279,
+  "booked": 95603,
+  "empty_seats": 35676,
+  "overall_fill_pct": 72.8,
+  "revenue_inr": 55812347,
+  "rev_per_avail_seat_inr": 425,
+  "low_fill_departures": 351,
+  "low_fill_share_pct": 11.3,
+  "weekend_fill_pct": 77.4,
+  "weekday_fill_pct": 69.2,
+  "weakest_route": "Lucknow-Kanpur",
+  "weakest_fill_pct": 62.4,
+  "strongest_route": "Delhi-Jaipur",
+  "strongest_fill_pct": 83.3,
+  "scenario_extra_seats": 1339,
+  "scenario_incremental_revenue_inr": 652501
+}
